@@ -7,3 +7,7 @@ Separate official depiction from technical identification and tool compatibility
 Never submit private communications, credentials, leaked builds, Larp, dumps, bypass instructions, proprietary assets, or material with uncertain provenance. Do not publish or activate Pages without owner approval.
 
 Run python scripts/build.py and the browser checks before review. Review the provenance matrix and ensure no secrets or third-party assets are staged.
+
+## Catalog-specific rules
+
+Peds uses a sourced pedKind: character, npc, or animal. Do not infer a playable character or runtime model from depiction. Vehicles may have a sourced in-game class. Weapons accepts fictional GTA VI items only, with a verified in-game class; no real-world specifications, instructions, performance, or operational guidance. Use null for unverified technical identifiers. Future objects, clothing and locations remain schema-only until scoped in.

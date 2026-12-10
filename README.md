@@ -1,6 +1,6 @@
 # Vanta Database
 
-Independent, evidence-first GTA VI metadata catalog. Version 0.1.0 is a private review MVP, not a complete asset database.
+Independent, evidence-first GTA VI metadata catalog. Version 0.2.0 is a private review MVP, not a complete asset database.
 
 ## Run locally
 Requires Python 3.10+ and a modern browser. No package installs.
@@ -8,15 +8,19 @@ Requires Python 3.10+ and a modern browser. No package installs.
 python scripts/build.py
 python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
-Open http://127.0.0.1:8000/. Stable detail links use hash routing (for example, #/entity/characters/jason-duval). The catalog ID is not an in-game identifier. Exports are at exports/entities.json and exports/entities.csv.
+Open http://127.0.0.1:8000/. Stable detail links use hash routing (for example, #/peds/jason-duval (legacy #/entity/characters/jason-duval still works)). The catalog ID is not an in-game identifier. Exports are at exports/entities.json and exports/entities.csv.
 
 Run browser checks with `python scripts/browser_test.py` (Chrome and an already installed websocket-client are required; no install is performed).
 
 ## Data
-- `data/entities.json`: audited source records; `schema/entities-v1.json`: versioned JSON Schema.
+- `data/entities.json`: audited source records; `schema/entities-v1.1.json`: versioned JSON Schema.
 - `data/references.json`: link-only technical index, not evidence of game entities.
 - Official depiction confirms a character name and depiction, not a model name, hash, runtime availability or tool support. Unknown fields are null.
-- Vehicles, objects, clothing and locations have no audited entries yet. Characters are not verified ped model assets.
+- Three first-version catalogs: Peds (#/peds), Vehicles (#/vehicles), Weapons (#/weapons). Each has its own route, search, evidence filter, and ped type or in-game class filter.
+- Peds includes characters, NPCs and animals when supported. The seven existing character IDs are unchanged. NPCs and animals have no audited entries yet; characters are not verified ped model assets.
+- Vehicles and Weapons are intentionally empty pending evidence. Weapons covers fictional GTA VI items only: in-game name, class, identifier when verified, and provenance. No real-world weapon specifications, instructions, or operational guidance.
+- Objects, clothing and locations remain reserved schema categories, not first-version catalogs.
+- Per-catalog JSON and CSV exports are available under exports/peds.*, exports/vehicles.*, and exports/weapons.*; combined exports remain available.
 - Native functions/namespaces: [Vanta Natives](https://github.com/VantaGTA6/natives). SixM integration is future work.
 - Build fails closed on unverified records. CSV serializes nested evidence as JSON; JSON is canonical.
 

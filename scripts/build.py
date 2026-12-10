@@ -43,13 +43,21 @@ def evidence(items):
         require(e["level"]!="unverified","Unverified evidence")
         datetime.date.fromisoformat(e["accessedAt"])
 def build():
-    data=load("data/entities.json"); validate(data,load("schema/entities-v1.json"))
+    data=load("data/entities.json"); validate(data,load("schema/entities-v1.1.json"))
     refs=load("data/references.json"); seen=set()
     for r in data["records"]:
         require(r["id"]==r["category"]+"/"+r["slug"] and r["id"] not in seen,"Duplicate or inconsistent ID")
         seen.add(r["id"])
         require(r["evidenceLevel"]!="unverified" and r["presence"]["status"]!="unverified","Unverified release entry")
         ev=r["presence"]["evidence"]; evidence(ev)
+        require((r["category"]=="characters") == (r["pedKind"] is not None),"Ped kind must be set only for Peds")
+        if r["pedKind"] is not None:
+            require(any("pedKind" in e["supports"] for e in ev),"Missing ped kind evidence")
+        if r["gameClass"] is not None:
+            require(r["category"] in ("vehicles","weapons") and any("gameClass" in e["supports"] for e in ev),"Missing game class evidence")
+        if r["category"]=="weapons":
+            require(r["gameClass"] is not None,"Weapons require a verified in-game class")
+            require(r["evidenceLevel"] in ("official","community-corroborated"),"Unverified weapon")
         for field in ("displayName","presence"):
             require(any(field in e["supports"] and e["level"]==r["evidenceLevel"] for e in ev),"Missing "+field+" evidence")
         if r["evidenceLevel"]=="official": require(all(e["url"].startswith("https://www.rockstargames.com/") for e in ev),"Official source must be Rockstar")
@@ -71,13 +79,20 @@ def build():
     for f in ("index.html","style.css","app.js"): shutil.copyfile(ROOT/"site"/f,out/f)
     for folder in ("data","exports","schema"): (out/folder).mkdir(exist_ok=True)
     for f in ("entities.json","references.json"): shutil.copyfile(ROOT/"data"/f,out/"data"/f)
-    shutil.copyfile(ROOT/"schema/entities-v1.json",out/"schema/entities-v1.json")
+    shutil.copyfile(ROOT/"schema/entities-v1.1.json",out/"schema/entities-v1.1.json")
     shutil.copyfile(ROOT/"data/entities.json",out/"exports/entities.json")
-    fields=list(load("schema/entities-v1.json")["properties"]["records"]["items"]["properties"])
+    fields=list(load("schema/entities-v1.1.json")["properties"]["records"]["items"]["properties"])
     with (out/"exports/entities.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader()
         for r in data["records"]:
             w.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else ("'"+v if isinstance(v,str) and v.startswith(("=","+","-","@")) else v) for k,v in r.items()})
     (out/".nojekyll").touch()
+    for slug,cat in (("peds","characters"),("vehicles","vehicles"),("weapons","weapons")):
+        rows=[r for r in data["records"] if r["category"]==cat]
+        (out/"exports"/(slug+".json")).write_text(json.dumps({"schemaVersion":data["schemaVersion"],"records":rows},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        with (out/"exports"/(slug+".csv")).open("w",encoding="utf-8",newline="") as f:
+            w=csv.DictWriter(f,fieldnames=fields); w.writeheader()
+            for r in rows:
+                w.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else ("'"+v if isinstance(v,str) and v.startswith(("=","+","-","@")) else v) for k,v in r.items()})
     print(f"PASS schema, IDs, field provenance, public URL policy, private-data pattern scan, build: {len(seen)} entities; {len(refs)} references")
 if __name__=="__main__": build()
