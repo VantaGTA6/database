@@ -43,7 +43,7 @@ def evidence(items):
         require(e["level"]!="unverified","Unverified evidence")
         datetime.date.fromisoformat(e["accessedAt"])
 def build():
-    data=load("data/entities.json"); validate(data,load("schema/entities-v1.1.json"))
+    data=load("data/entities.json"); validate(data,load("schema/entities-v1.2.json"))
     refs=load("data/references.json"); seen=set()
     for r in data["records"]:
         require(r["id"]==r["category"]+"/"+r["slug"] and r["id"] not in seen,"Duplicate or inconsistent ID")
@@ -53,6 +53,19 @@ def build():
         require((r["category"]=="characters") == (r["pedKind"] is not None),"Ped kind must be set only for Peds")
         if r["pedKind"] is not None:
             require(any("pedKind" in e["supports"] for e in ev),"Missing ped kind evidence")
+        record_type=r["recordType"]
+        if record_type=="named-character":
+            require(r["category"]=="characters" and r["pedKind"]=="character","Named character classification mismatch")
+            require(r["presence"]["status"] in ("officially-depicted","officially-credited"),"Named character requires official depiction or credit")
+        elif record_type=="observed-npc":
+            require(r["category"]=="characters" and r["pedKind"]=="npc" and r["presence"]["status"]=="observed","Observed NPC classification mismatch")
+        elif record_type=="observed-animal":
+            require(r["category"]=="characters" and r["pedKind"]=="animal" and r["presence"]["status"]=="observed","Observed animal classification mismatch")
+        elif record_type=="technical-ped-model":
+            require(r["category"]=="characters" and r["technicalIdentification"] is not None,"Technical ped model requires technical evidence")
+            require(r["internalName"] is not None or r["hash"] is not None,"Technical ped model requires a confirmed identifier")
+            require(any(k in e["supports"] for e in r["technicalIdentification"]["evidence"] for k in ("internalName","hash")),"Technical identifier lacks field-level evidence")
+        require(any("recordType" in e["supports"] for e in ev),"Missing record type provenance")
         if r["gameClass"] is not None:
             require(r["category"] in ("vehicles","weapons") and any("gameClass" in e["supports"] for e in ev),"Missing game class evidence")
         if r["category"]=="weapons":
@@ -79,9 +92,9 @@ def build():
     for f in ("index.html","style.css","app.js"): shutil.copyfile(ROOT/"site"/f,out/f)
     for folder in ("data","exports","schema"): (out/folder).mkdir(exist_ok=True)
     for f in ("entities.json","references.json"): shutil.copyfile(ROOT/"data"/f,out/"data"/f)
-    shutil.copyfile(ROOT/"schema/entities-v1.1.json",out/"schema/entities-v1.1.json")
+    shutil.copyfile(ROOT/"schema/entities-v1.2.json",out/"schema/entities-v1.2.json")
     shutil.copyfile(ROOT/"data/entities.json",out/"exports/entities.json")
-    fields=list(load("schema/entities-v1.1.json")["properties"]["records"]["items"]["properties"])
+    fields=list(load("schema/entities-v1.2.json")["properties"]["records"]["items"]["properties"])
     with (out/"exports/entities.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader()
         for r in data["records"]:

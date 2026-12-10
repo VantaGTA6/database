@@ -13,11 +13,11 @@ Open http://127.0.0.1:8000/. Stable detail links use hash routing (for example, 
 Run browser checks with `python scripts/browser_test.py` (Chrome and an already installed websocket-client are required; no install is performed).
 
 ## Data
-- `data/entities.json`: audited source records; `schema/entities-v1.1.json`: versioned JSON Schema.
+- `data/entities.json`: audited source records; `schema/entities-v1.2.json`: versioned JSON Schema.
 - `data/references.json`: link-only technical index, not evidence of game entities.
-- Official depiction confirms a character name and depiction, not a model name, hash, runtime availability or tool support. Unknown fields are null.
+- Official depiction and official cast credit are distinct evidence statuses. Neither proves a model name, hash, runtime availability or tool support. Unknown fields are null. Record types distinguish named characters, observed NPCs, observed animals and technical ped models.
 - Three first-version catalogs: Peds (#/peds), Vehicles (#/vehicles), Weapons (#/weapons). Each has its own route, search, evidence filter, and ped type or in-game class filter.
-- Peds includes characters, NPCs and animals when supported. The seven existing character IDs are unchanged. NPCs and animals have no audited entries yet; characters are not verified ped model assets.
+- Peds includes characters, NPCs and animals when supported. The seven existing character IDs are unchanged; eight named cast characters have been added. All 15 are named-character records. NPCs, animals and technical ped models have no audited entries yet; a cast credit or screenshot label does not establish a runtime model.
 - Vehicles and Weapons are intentionally empty pending evidence. Weapons covers fictional GTA VI items only: in-game name, class, identifier when verified, and provenance. No real-world weapon specifications, instructions, or operational guidance.
 - Objects, clothing and locations remain reserved schema categories, not first-version catalogs.
 - Per-catalog JSON and CSV exports are available under exports/peds.*, exports/vehicles.*, and exports/weapons.*; combined exports remain available.
@@ -29,3 +29,7 @@ Keep this repository private. No Pages workflow or publishing configuration is s
 
 ## Rights
 Independent project, not affiliated with Rockstar Games or Take-Two Interactive. Their trademarks and intellectual property remain theirs. No game files, artwork, private messages, source prose, or third-party datasets are included. No blanket license is granted over third-party metadata. Original project code has no public license selected yet; owner approval is required before public release.
+
+## Peds audit
+
+See research/peds-audit-2026-12-10.md for the included batch, source locators, exclusions and remaining evidence gaps.

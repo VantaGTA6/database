@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "records": [
     {
       "id": "characters/jason-duval",
@@ -16,25 +16,27 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Jason Duval Video Clip",
+            "locator": "Jason Duval 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Jason Duval",
+            "locator": "Cast / MAIN CAST ? Jason Duval",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType",
+              "displayName"
             ]
           }
         ]
@@ -46,7 +48,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named protagonist officially identified in Rockstar's Grand Theft Auto VI character materials."
     },
     {
       "id": "characters/lucia-caminos",
@@ -63,25 +67,27 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Lucia Caminos Video Clip",
+            "locator": "Lucia Caminos 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Lucia Caminos",
+            "locator": "Cast / MAIN CAST ? Lucia Caminos",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType",
+              "displayName"
             ]
           }
         ]
@@ -93,7 +99,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named protagonist officially identified in Rockstar's Grand Theft Auto VI character materials."
     },
     {
       "id": "characters/cal-hampton",
@@ -110,25 +118,26 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Cal Hampton Video Clip",
+            "locator": "Cal Hampton 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Cal Hampton",
+            "locator": "Cast / MAIN CAST ? Cal",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           }
         ]
@@ -140,7 +149,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character officially identified in Rockstar's Grand Theft Auto VI materials; technical ped identity remains unverified."
     },
     {
       "id": "characters/boobie-ike",
@@ -157,25 +168,27 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Boobie Ike Video Clip",
+            "locator": "Boobie Ike 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Boobie Ike",
+            "locator": "Cast / MAIN CAST ? Boobie Ike",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType",
+              "displayName"
             ]
           }
         ]
@@ -187,7 +200,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character officially identified in Rockstar's Grand Theft Auto VI materials; technical ped identity remains unverified."
     },
     {
       "id": "characters/drequan-priest",
@@ -204,25 +219,26 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Dre'Quan Priest Video Clip",
+            "locator": "Dre'Quan Priest 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Dre'Quan Priest",
+            "locator": "Cast / MAIN CAST ? Dre?Quan",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           }
         ]
@@ -234,7 +250,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character officially identified in Rockstar's Grand Theft Auto VI materials; technical ped identity remains unverified."
     },
     {
       "id": "characters/raul-bautista",
@@ -251,25 +269,27 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Raul Bautista Video Clip",
+            "locator": "Raul Bautista 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Raul Bautista",
+            "locator": "Cast / MAIN CAST ? Raul Bautista",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType",
+              "displayName"
             ]
           }
         ]
@@ -281,7 +301,9 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character officially identified in Rockstar's Grand Theft Auto VI materials; technical ped identity remains unverified."
     },
     {
       "id": "characters/brian-heder",
@@ -298,25 +320,27 @@
         "status": "officially-depicted",
         "evidence": [
           {
-            "url": "https://www.rockstargames.com/VI/media/videos",
+            "url": "https://www.rockstargames.com/VI/media/screenshots",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Brian Heder Video Clip",
+            "locator": "Brian Heder 01",
             "supports": [
               "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType"
             ]
           },
           {
-            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "url": "https://www.rockstargames.com/VI/credits",
             "accessedAt": "2026-12-10",
             "level": "official",
-            "locator": "Brian Heder",
+            "locator": "Cast / MAIN CAST ? Brian Heder",
             "supports": [
-              "displayName",
               "presence",
-              "pedKind"
+              "pedKind",
+              "recordType",
+              "displayName"
             ]
           }
         ]
@@ -328,7 +352,321 @@
         "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
       },
       "pedKind": "character",
-      "gameClass": null
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character officially identified in Rockstar's Grand Theft Auto VI materials; technical ped identity remains unverified."
+    },
+    {
+      "id": "characters/donnie",
+      "slug": "donnie",
+      "category": "characters",
+      "displayName": "Donnie",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Donnie",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/lori-heder",
+      "slug": "lori-heder",
+      "category": "characters",
+      "displayName": "Lori Heder",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Lori Heder",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/kenton-rees",
+      "slug": "kenton-rees",
+      "category": "characters",
+      "displayName": "Kenton Rees",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Kenton Rees",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/andy",
+      "slug": "andy",
+      "category": "characters",
+      "displayName": "Andy",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Andy",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/katerina-rosselli",
+      "slug": "katerina-rosselli",
+      "category": "characters",
+      "displayName": "Katerina Rosselli",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Katerina Rosselli",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/mattia-tauro",
+      "slug": "mattia-tauro",
+      "category": "characters",
+      "displayName": "Mattia Tauro",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Mattia Tauro",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/pilot-pete",
+      "slug": "pilot-pete",
+      "category": "characters",
+      "displayName": "Pilot Pete",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Pilot Pete",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
+    },
+    {
+      "id": "characters/captain-aldo-mendez",
+      "slug": "captain-aldo-mendez",
+      "category": "characters",
+      "displayName": "Captain Aldo M?ndez",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-credited",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/credits",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cast / MAIN CAST ? Captain Aldo M?ndez",
+            "supports": [
+              "displayName",
+              "presence",
+              "pedKind",
+              "recordType"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Minimal factual character name only; third-party IP remains with its owners. No media or source prose reproduced."
+      },
+      "pedKind": "character",
+      "gameClass": null,
+      "recordType": "named-character",
+      "description": "Named character credited in Rockstar's official Grand Theft Auto VI main cast. No technical ped identifier or tool compatibility is established by this credit."
     }
   ]
 }

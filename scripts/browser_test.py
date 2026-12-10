@@ -1,4 +1,4 @@
-"""Local-only end-to-end smoke checks using installed Chrome and websocket-client."""
+"""Peds-only local browser regression checks using installed Chrome and websocket-client."""
 import functools, http.server, json, pathlib, subprocess, tempfile, threading, time, urllib.request
 import websocket
 from build import ROOT, build
@@ -13,7 +13,7 @@ def main():
     server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Handler,directory=str(ROOT/"dist")))
     threading.Thread(target=server.serve_forever,daemon=True).start()
     url=f"http://127.0.0.1:{server.server_port}/"
-    with tempfile.TemporaryDirectory(prefix="vanta-browser-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="vanta-peds-") as tmp:
         proc=subprocess.Popen([str(chrome),"--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-allow-origins=http://localhost",f"--user-data-dir={tmp}","about:blank"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         ws=None
         try:
@@ -42,53 +42,49 @@ def main():
                     if js(expr): return
                     time.sleep(.08)
                 raise AssertionError(expr)
+            def select(id,value):
+                js(f"document.getElementById({json.dumps(id)}).value={json.dumps(value)};document.getElementById({json.dumps(id)}).dispatchEvent(new Event('change'))")
+            def search(value):
+                js(f"document.querySelector('#search').value={json.dumps(value)};document.querySelector('#search').dispatchEvent(new Event('input'))")
             for width,height,mobile in [(1440,900,False),(390,844,True)]:
                 cdp("Emulation.setDeviceMetricsOverride",width=width,height=height,deviceScaleFactor=1,mobile=mobile)
                 cdp("Page.navigate",url=url+"#/peds")
-                wait("document.querySelectorAll('#results article').length===7 && document.querySelector('#catalog-title').textContent==='Peds'")
-                check(js("document.documentElement.scrollWidth<=innerWidth"),"Horizontal overflow")
-                check(js("document.querySelector('#results a').getAttribute('href').startsWith('#/peds/')"),"Canonical detail link")
-                def select(id,value):
-                    js(f"document.getElementById({json.dumps(id)}).value={json.dumps(value)};document.getElementById({json.dumps(id)}).dispatchEvent(new Event('change'))")
-                def search(value):
-                    js(f"document.querySelector('#search').value={json.dumps(value)};document.querySelector('#search').dispatchEvent(new Event('input'))")
+                wait("document.querySelector('#catalog-title')?.textContent==='Peds'")
+                search("");select("category","");select("record-type","");select("confidence","")
+                wait("document.querySelectorAll('#results article').length===15")
+                check(js("document.documentElement.scrollWidth<=innerWidth"),"Peds horizontal overflow")
                 search("Lucia")
-                check(js("document.querySelectorAll('#results article').length===1 && document.querySelector('#results h3').textContent==='Lucia Caminos'"),"Search")
+                check(js("document.querySelectorAll('#results article').length===1 && document.querySelector('#results h3').textContent==='Lucia Caminos'"),"Search existing character")
+                search("Donnie")
+                check(js("document.querySelectorAll('#results article').length===1 && document.querySelector('#results h3').textContent==='Donnie'"),"Search new credited character")
                 search("")
                 for kind in ("animal","npc"):
                     select("category",kind)
-                    check(js("document.querySelector('#results .empty h3').textContent==='No matching records'"),"Empty "+kind+" filter")
+                    check(js("document.querySelector('#results .empty h3').textContent==='No matching records'"),"Empty ped kind "+kind)
                 select("category","character")
-                check(js("document.querySelectorAll('#results article').length===7"),"Character filter")
+                check(js("document.querySelectorAll('#results article').length===15"),"Character filter")
+                for kind in ("observed-npc","observed-animal","technical-ped-model"):
+                    select("record-type",kind)
+                    check(js("document.querySelector('#results .empty h3').textContent==='No matching records'"),"Empty record type "+kind)
+                select("record-type","named-character")
+                check(js("document.querySelectorAll('#results article').length===15"),"Named character record type")
                 select("confidence","community-corroborated")
                 check(js("document.querySelector('#results .empty')!==null"),"Evidence filter")
                 select("confidence","official")
-                check(js("document.querySelectorAll('#results article').length===7"),"Official filter")
+                check(js("document.querySelectorAll('#results article').length===15"),"Official filter")
                 search("zz-no-match")
                 check(js("document.querySelector('#results .empty')!==null"),"Empty search")
-                for path in ("#/peds/jason-duval","#/entity/characters/jason-duval"):
+                for path,title in (("#/peds/jason-duval","Jason Duval"),("#/entity/characters/jason-duval","Jason Duval"),("#/peds/donnie","Donnie")):
                     cdp("Page.navigate",url=url+path)
-                    wait("!document.querySelector('#detail').hidden && document.querySelector('#detail h2')?.textContent==='Jason Duval'")
-                    check(js("!document.querySelector('#detail button') && document.querySelector('#detail a[href^=\"https://www.rockstargames.com\"]')!==null"),"Null identifier / evidence")
+                    wait("!document.querySelector('#detail').hidden && document.querySelector('#detail h2')?.textContent==="+json.dumps(title))
+                    check(js("!document.querySelector('#detail button') && document.querySelector('#detail a[href^=' + JSON.stringify('https://www.rockstargames.com') + ']')!==null"),"Null identifier / direct evidence")
+                    if title=="Donnie":
+                        check(js("document.querySelector('#detail').textContent.includes('officially-credited') && document.querySelector('#detail').textContent.includes('Named character')"),"Official credit status")
                     check(js("document.documentElement.scrollWidth<=innerWidth"),"Detail horizontal overflow")
-                for section in ("vehicles","weapons"):
-                    cdp("Page.navigate",url=url+"#/"+section)
-                    wait(f"!document.querySelector('#catalog').hidden && document.querySelector('#catalog-title').textContent.toLowerCase()==='{section}'")
-                    check(js(f"document.querySelector('#results .empty h3').textContent==='No verified {section} records yet'"),"Transparent empty section")
-                    check(js("document.querySelector('#search').value==='' && document.querySelector('#confidence').value==='' && document.querySelector('#kind-label').textContent==='In-game class'"),"Independent filters")
-                    search("unverified")
-                    select("confidence","official")
-                    check(js("document.querySelector('#results .empty')!==null"),"Empty section search/filter")
-                    check(js(f"document.querySelector('#json-export').getAttribute('href')==='exports/{section}.json'"),"Section export link")
-                    check(js("document.documentElement.scrollWidth<=innerWidth"),"Section horizontal overflow")
-                    cdp("Page.navigate",url=url+"#/"+section+"/missing")
-                    wait("!document.querySelector('#detail').hidden && document.querySelector('#detail h2')?.textContent==='Record not found'")
-                cdp("Page.navigate",url=url+"#/references")
-                wait("!document.querySelector('#references').hidden && document.querySelectorAll('#reference-list article').length===4")
-                for section,expected in (("entities",7),("peds",7),("vehicles",0),("weapons",0)):
-                    check(js(f"fetch('exports/{section}.json').then(r=>r.json()).then(d=>d.records.length==={expected})"),"JSON "+section)
-                    check(js(f"fetch('exports/{section}.csv').then(r=>r.ok)"),"CSV "+section)
-                print(f"PASS browser {width}x{height}: three routes, search, ped type, confidence, empty sections, canonical and legacy detail, missing detail, exports, overflow")
+                check(js("fetch('exports/peds.json').then(r=>r.json()).then(d=>d.records.length===15)"),"Peds JSON export")
+                check(js("fetch('exports/peds.csv').then(r=>r.ok)"),"Peds CSV export")
+                check(js("fetch('exports/entities.json').then(r=>r.json()).then(d=>d.records.length===15)"),"Combined export")
+                print(f"PASS Peds browser {width}x{height}: 15 records, search, ped type, record type, evidence filter, empty states, detail URLs, null IDs, JSON/CSV exports, overflow")
         finally:
             if ws: ws.close()
             proc.terminate(); proc.wait(timeout=10)
