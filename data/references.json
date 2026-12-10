@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Vanta Natives",
+    "url": "https://github.com/VantaGTA6/natives",
+    "note": "Canonical native functions and namespaces; link only.",
+    "accessedAt": "2026-12-10",
+    "rights": "Link only; no content imported."
+  },
+  {
+    "name": "Lineup",
+    "url": "https://github.com/TheAirborneCoder/Lineup",
+    "note": "Project homepage; no independent compatibility validation.",
+    "accessedAt": "2026-12-10",
+    "rights": "Link only; no content imported."
+  },
+  {
+    "name": "OpenVI",
+    "url": "https://github.com/TheoBIET/OpenVI",
+    "note": "Project homepage; no independent compatibility validation.",
+    "accessedAt": "2026-12-10",
+    "rights": "Link only; no content imported."
+  },
+  {
+    "name": "RageTools",
+    "url": "https://rage.tools/",
+    "note": "Public project homepage; provenance of its datasets not audited. No data imported.",
+    "accessedAt": "2026-12-10",
+    "rights": "Link only; no content imported."
+  }
+]

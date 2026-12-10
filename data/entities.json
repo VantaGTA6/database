@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "1.0.0",
+  "records": [
+    {
+      "id": "characters/jason-duval",
+      "slug": "jason-duval",
+      "category": "characters",
+      "displayName": "Jason Duval",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Jason Duval Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Jason Duval",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/lucia-caminos",
+      "slug": "lucia-caminos",
+      "category": "characters",
+      "displayName": "Lucia Caminos",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Lucia Caminos Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Lucia Caminos",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/cal-hampton",
+      "slug": "cal-hampton",
+      "category": "characters",
+      "displayName": "Cal Hampton",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cal Hampton Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Cal Hampton",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/boobie-ike",
+      "slug": "boobie-ike",
+      "category": "characters",
+      "displayName": "Boobie Ike",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Boobie Ike Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Boobie Ike",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/drequan-priest",
+      "slug": "drequan-priest",
+      "category": "characters",
+      "displayName": "Dre'Quan Priest",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Dre'Quan Priest Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Dre'Quan Priest",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/raul-bautista",
+      "slug": "raul-bautista",
+      "category": "characters",
+      "displayName": "Raul Bautista",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Raul Bautista Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Raul Bautista",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    },
+    {
+      "id": "characters/brian-heder",
+      "slug": "brian-heder",
+      "category": "characters",
+      "displayName": "Brian Heder",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "official",
+      "presence": {
+        "status": "officially-depicted",
+        "evidence": [
+          {
+            "url": "https://www.rockstargames.com/VI/media/videos",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Brian Heder Video Clip",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          },
+          {
+            "url": "https://www.rockstargames.com/VI/only-in-leonida/jason",
+            "accessedAt": "2026-12-10",
+            "level": "official",
+            "locator": "Brian Heder",
+            "supports": [
+              "displayName",
+              "presence"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "Name only; third-party IP remains with its owners. No media or source prose reproduced."
+      }
+    }
+  ]
+}
