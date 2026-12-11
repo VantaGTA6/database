@@ -1,0 +1,2677 @@
+{
+  "addedCanonicalRecords": [
+    {
+      "id": "vehicles/gtabase-buckingham-gilf-windsor",
+      "slug": "gtabase-buckingham-gilf-windsor",
+      "category": "vehicles",
+      "displayName": "Buckingham GILF Windsor",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/gilf-windsor",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Buckingham GILF Windsor / Coupe (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "Coupe",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-benefactor-freddie-s-dubsta",
+      "slug": "gtabase-benefactor-freddie-s-dubsta",
+      "category": "vehicles",
+      "displayName": "Benefactor Freddie's Dubsta",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/freddies-dubsta",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Benefactor Freddie's Dubsta / SUV (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "SUV",
+      "description": "Community-listed named variant of Dubsta.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-declasse-caliente-picador",
+      "slug": "gtabase-declasse-caliente-picador",
+      "category": "vehicles",
+      "displayName": "Declasse Caliente Picador",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/caliente-picador",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Declasse Caliente Picador / Muscle (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "Muscle",
+      "description": "Community-listed named variant of Picador '72.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-benefactor-fatstaks-dubsta",
+      "slug": "gtabase-benefactor-fatstaks-dubsta",
+      "category": "vehicles",
+      "displayName": "Benefactor Fatstaks Dubsta",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/fatstaks-dubsta",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Benefactor Fatstaks Dubsta / SUV (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "SUV",
+      "description": "Community-listed named variant of Dubsta.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-benefactor-gilded-dubsta",
+      "slug": "gtabase-benefactor-gilded-dubsta",
+      "category": "vehicles",
+      "displayName": "Benefactor Gilded Dubsta",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/gilded-dubsta",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Benefactor Gilded Dubsta / SUV (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "SUV",
+      "description": "Community-listed named variant of Dubsta.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-benefactor-red-queen-dubsta",
+      "slug": "gtabase-benefactor-red-queen-dubsta",
+      "category": "vehicles",
+      "displayName": "Benefactor Red Queen Dubsta",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/red-queen-dubsta",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Benefactor Red Queen Dubsta / SUV (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "SUV",
+      "description": "Community-listed named variant of Dubsta.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-buckingham-gold-scarab-windsor",
+      "slug": "gtabase-buckingham-gold-scarab-windsor",
+      "category": "vehicles",
+      "displayName": "Buckingham Gold Scarab Windsor",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/gold-scarab-windsor",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Buckingham Gold Scarab Windsor / Coupe (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "Coupe",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-buckingham-bourbon-windsor",
+      "slug": "gtabase-buckingham-bourbon-windsor",
+      "category": "vehicles",
+      "displayName": "Buckingham Bourbon Windsor",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/bourbon-windsor",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Buckingham Bourbon Windsor / Coupe (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "Coupe",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "recordType": "community-catalog-label"
+    },
+    {
+      "id": "vehicles/gtabase-annis-yago-s-elegy",
+      "slug": "gtabase-annis-yago-s-elegy",
+      "category": "vehicles",
+      "displayName": "Annis Yago's Elegy",
+      "aliases": [],
+      "internalName": null,
+      "hash": null,
+      "gameVersion": null,
+      "availability": null,
+      "evidenceLevel": "community-listed",
+      "presence": {
+        "status": "community-listed",
+        "evidence": [
+          {
+            "url": "https://www.gtabase.com/pt/gta-6/veiculos/yagos-elegy",
+            "accessedAt": "2026-12-11",
+            "level": "community-listed",
+            "locator": "Annis Yago's Elegy / Coupe (indexed individual page)",
+            "supports": [
+              "displayName",
+              "presence",
+              "recordType",
+              "gameClass"
+            ]
+          }
+        ]
+      },
+      "technicalIdentification": null,
+      "toolCompatibility": null,
+      "rights": {
+        "basis": "minimal-factual-metadata",
+        "note": "GTABase factual metadata; no media or editorial prose."
+      },
+      "pedKind": null,
+      "gameClass": "Coupe",
+      "description": "Community-listed named variant of Elegy '90.",
+      "recordType": "community-catalog-label"
+    }
+  ],
+  "unmatchedDatabankCandidates": [
+    {
+      "sourceId": "vehicles/alpha",
+      "name": "Alpha",
+      "sourceUrl": "https://gta6databank.com/vehicles/alpha",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/arcturus",
+      "name": "Arcturus",
+      "sourceUrl": "https://gta6databank.com/vehicles/arcturus",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/benson",
+      "name": "Benson",
+      "sourceUrl": "https://gta6databank.com/vehicles/benson",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/bison-1800-police",
+      "name": "Bison 1800 (Police)",
+      "sourceUrl": "https://gta6databank.com/vehicles/bison-1800-police",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/blazer",
+      "name": "Blazer",
+      "sourceUrl": "https://gta6databank.com/vehicles/blazer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/blista",
+      "name": "Blista",
+      "sourceUrl": "https://gta6databank.com/vehicles/blista",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/bobcat-xl",
+      "name": "Bobcat XL",
+      "sourceUrl": "https://gta6databank.com/vehicles/bobcat-xl",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/btn-delmar",
+      "name": "BTN Delmar",
+      "sourceUrl": "https://gta6databank.com/vehicles/btn-delmar",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buccaneer",
+      "name": "Buccaneer",
+      "sourceUrl": "https://gta6databank.com/vehicles/buccaneer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buccaneer-custom",
+      "name": "Buccaneer Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/buccaneer-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buffalo",
+      "name": "Buffalo",
+      "sourceUrl": "https://gta6databank.com/vehicles/buffalo",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buffalo-stx",
+      "name": "Buffalo STX",
+      "sourceUrl": "https://gta6databank.com/vehicles/buffalo-stx",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buffalo-stx-pursuit",
+      "name": "Buffalo STX Pursuit",
+      "sourceUrl": "https://gta6databank.com/vehicles/buffalo-stx-pursuit",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/burrito",
+      "name": "Burrito",
+      "sourceUrl": "https://gta6databank.com/vehicles/burrito",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/buzzard-attack-chopper",
+      "name": "Buzzard Attack Chopper",
+      "sourceUrl": "https://gta6databank.com/vehicles/buzzard-attack-chopper",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/cheetah-classic",
+      "name": "Cheetah Classic",
+      "sourceUrl": "https://gta6databank.com/vehicles/cheetah-classic",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/chino",
+      "name": "Chino",
+      "sourceUrl": "https://gta6databank.com/vehicles/chino",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/chino-custom",
+      "name": "Chino Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/chino-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/comet-retro-custom",
+      "name": "Comet Retro Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/comet-retro-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/comet-s2-cabrio",
+      "name": "Comet S2 Cabrio",
+      "sourceUrl": "https://gta6databank.com/vehicles/comet-s2-cabrio",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/creado",
+      "name": "Creado",
+      "sourceUrl": "https://gta6databank.com/vehicles/creado",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/df8-90",
+      "name": "DF8-90",
+      "sourceUrl": "https://gta6databank.com/vehicles/df8-90",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/dinghy",
+      "name": "Dinghy",
+      "sourceUrl": "https://gta6databank.com/vehicles/dinghy",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/dominator-buggy",
+      "name": "Dominator Buggy",
+      "sourceUrl": "https://gta6databank.com/vehicles/dominator-buggy",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/dominator-gtx",
+      "name": "Dominator GTX",
+      "sourceUrl": "https://gta6databank.com/vehicles/dominator-gtx",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/elegy-retro-custom",
+      "name": "Elegy Retro Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/elegy-retro-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/emperor",
+      "name": "Emperor",
+      "sourceUrl": "https://gta6databank.com/vehicles/emperor",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/faggio",
+      "name": "Faggio",
+      "sourceUrl": "https://gta6databank.com/vehicles/faggio",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/feroci",
+      "name": "Feroci",
+      "sourceUrl": "https://gta6databank.com/vehicles/feroci",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/futo",
+      "name": "Futo",
+      "sourceUrl": "https://gta6databank.com/vehicles/futo",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/ganado",
+      "name": "Ganado",
+      "sourceUrl": "https://gta6databank.com/vehicles/ganado",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/gauntlet-classic-custom",
+      "name": "Gauntlet Classic Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/gauntlet-classic-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/gauntlet-interceptor",
+      "name": "Gauntlet Interceptor",
+      "sourceUrl": "https://gta6databank.com/vehicles/gauntlet-interceptor",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/hellion",
+      "name": "Hellion",
+      "sourceUrl": "https://gta6databank.com/vehicles/hellion",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/impaler-lx",
+      "name": "Impaler LX",
+      "sourceUrl": "https://gta6databank.com/vehicles/impaler-lx",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/impaler-sz",
+      "name": "Impaler SZ",
+      "sourceUrl": "https://gta6databank.com/vehicles/impaler-sz",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/infernus-classic",
+      "name": "Infernus Classic",
+      "sourceUrl": "https://gta6databank.com/vehicles/infernus-classic",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/ingot",
+      "name": "Ingot",
+      "sourceUrl": "https://gta6databank.com/vehicles/ingot",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/itali-gto",
+      "name": "Itali GTO",
+      "sourceUrl": "https://gta6databank.com/vehicles/itali-gto",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/jet",
+      "name": "Jet",
+      "sourceUrl": "https://gta6databank.com/vehicles/jet",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/journey-ii",
+      "name": "Journey II",
+      "sourceUrl": "https://gta6databank.com/vehicles/journey-ii",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/locust",
+      "name": "Locust",
+      "sourceUrl": "https://gta6databank.com/vehicles/locust",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/mamba-gt",
+      "name": "Mamba GT",
+      "sourceUrl": "https://gta6databank.com/vehicles/mamba-gt",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/minivan",
+      "name": "Minivan",
+      "sourceUrl": "https://gta6databank.com/vehicles/minivan",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/mixer",
+      "name": "Mixer",
+      "sourceUrl": "https://gta6databank.com/vehicles/mixer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/montagne-police",
+      "name": "Montagne (police)",
+      "sourceUrl": "https://gta6databank.com/vehicles/montagne-police",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/montagne-unmarked",
+      "name": "Montagne (unmarked)",
+      "sourceUrl": "https://gta6databank.com/vehicles/montagne-unmarked",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/moonbeam",
+      "name": "Moonbeam",
+      "sourceUrl": "https://gta6databank.com/vehicles/moonbeam",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/novak",
+      "name": "Novak",
+      "sourceUrl": "https://gta6databank.com/vehicles/novak",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/paragon-r",
+      "name": "Paragon R",
+      "sourceUrl": "https://gta6databank.com/vehicles/paragon-r",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/phantom",
+      "name": "Phantom",
+      "sourceUrl": "https://gta6databank.com/vehicles/phantom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/phantom-custom",
+      "name": "Phantom Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/phantom-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/phoenix",
+      "name": "Phoenix",
+      "sourceUrl": "https://gta6databank.com/vehicles/phoenix",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/police-cruiser",
+      "name": "Police Cruiser",
+      "sourceUrl": "https://gta6databank.com/vehicles/police-cruiser",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/police-cruiser-2",
+      "name": "Police Cruiser",
+      "sourceUrl": "https://gta6databank.com/vehicles/police-cruiser-2",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/primo-custom",
+      "name": "Primo Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/primo-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/rancher",
+      "name": "Rancher",
+      "sourceUrl": "https://gta6databank.com/vehicles/rancher",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/rebel",
+      "name": "Rebel",
+      "sourceUrl": "https://gta6databank.com/vehicles/rebel",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/reef-clipper-ii",
+      "name": "Reef Clipper II",
+      "sourceUrl": "https://gta6databank.com/vehicles/reef-clipper-ii",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/regina",
+      "name": "Regina",
+      "sourceUrl": "https://gta6databank.com/vehicles/regina",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/riata-classic",
+      "name": "Riata Classic",
+      "sourceUrl": "https://gta6databank.com/vehicles/riata-classic",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/rolls-royce-cullinan-inspired-car",
+      "name": "Rolls-Royce Cullinan-inspired car",
+      "sourceUrl": "https://gta6databank.com/vehicles/rolls-royce-cullinan-inspired-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/ruiner",
+      "name": "Ruiner",
+      "sourceUrl": "https://gta6databank.com/vehicles/ruiner",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/rumpo-custom",
+      "name": "Rumpo Custom",
+      "sourceUrl": "https://gta6databank.com/vehicles/rumpo-custom",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/s23",
+      "name": "S23",
+      "sourceUrl": "https://gta6databank.com/vehicles/s23",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/sabre-turbo",
+      "name": "Sabre Turbo",
+      "sourceUrl": "https://gta6databank.com/vehicles/sabre-turbo",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/sadler",
+      "name": "Sadler",
+      "sourceUrl": "https://gta6databank.com/vehicles/sadler",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/sanchez-livery",
+      "name": "Sanchez (livery)",
+      "sourceUrl": "https://gta6databank.com/vehicles/sanchez-livery",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/schafter-lwb",
+      "name": "Schafter LWB",
+      "sourceUrl": "https://gta6databank.com/vehicles/schafter-lwb",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/seashark",
+      "name": "Seashark",
+      "sourceUrl": "https://gta6databank.com/vehicles/seashark",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/seashark-2",
+      "name": "Seashark",
+      "sourceUrl": "https://gta6databank.com/vehicles/seashark-2",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/sheriff-suv",
+      "name": "Sheriff SUV",
+      "sourceUrl": "https://gta6databank.com/vehicles/sheriff-suv",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/slamvan",
+      "name": "Slamvan",
+      "sourceUrl": "https://gta6databank.com/vehicles/slamvan",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/stanier",
+      "name": "Stanier",
+      "sourceUrl": "https://gta6databank.com/vehicles/stanier",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/static-planes",
+      "name": "Static Planes",
+      "sourceUrl": "https://gta6databank.com/vehicles/static-planes",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/stratum",
+      "name": "Stratum",
+      "sourceUrl": "https://gta6databank.com/vehicles/stratum",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/tailgater",
+      "name": "Tailgater",
+      "sourceUrl": "https://gta6databank.com/vehicles/tailgater",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/tow-truck",
+      "name": "Tow Truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/tow-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/transgressor",
+      "name": "Transgressor",
+      "sourceUrl": "https://gta6databank.com/vehicles/transgressor",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/tulip",
+      "name": "Tulip",
+      "sourceUrl": "https://gta6databank.com/vehicles/tulip",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/tulip-m-100",
+      "name": "Tulip M-100",
+      "sourceUrl": "https://gta6databank.com/vehicles/tulip-m-100",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-6x6-conversion-van",
+      "name": "Unnamed GTA VI 6x6 conversion van",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-6x6-conversion-van",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-audi-q7-inspired-suv",
+      "name": "Unnamed GTA VI Audi Q7-inspired SUV",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-audi-q7-inspired-suv",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-azimut-85-inspired-yacht",
+      "name": "Unnamed GTA VI Azimut 85-inspired yacht",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-azimut-85-inspired-yacht",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-azimut-atlantis-45-inspired-yacht",
+      "name": "Unnamed GTA VI Azimut Atlantis 45-inspired yacht",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-azimut-atlantis-45-inspired-yacht",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-boat-trailer",
+      "name": "Unnamed GTA VI boat trailer",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-boat-trailer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-box-trailer",
+      "name": "Unnamed GTA VI box trailer",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-box-trailer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-bravado-minivan",
+      "name": "Unnamed GTA VI Bravado minivan",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-minivan",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-bravado-minivan-taxi",
+      "name": "Unnamed GTA VI Bravado minivan taxi",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-minivan-taxi",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-bravado-monster-truck",
+      "name": "Unnamed GTA VI Bravado monster truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-monster-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-brute-excavator",
+      "name": "Unnamed GTA VI Brute excavator",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-brute-excavator",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-buick-reatta-inspired-convertible",
+      "name": "Unnamed GTA VI Buick Reatta-inspired convertible",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-buick-reatta-inspired-convertible",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-buick-skylark-inspired-car",
+      "name": "Unnamed GTA VI Buick Skylark-inspired car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-buick-skylark-inspired-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-burrito-shuttle-bus",
+      "name": "Unnamed GTA VI Burrito shuttle bus",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-burrito-shuttle-bus",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-canis-pickup-truck",
+      "name": "Unnamed GTA VI Canis pickup truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-canis-pickup-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-carbon-rs-stock-motorcycle",
+      "name": "Unnamed GTA VI Carbon RS stock motorcycle",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-carbon-rs-stock-motorcycle",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-chrysler-lebaron-town-and-country-inspired-station-wagon",
+      "name": "Unnamed GTA VI Chrysler LeBaron Town & Country-inspired station wagon",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-chrysler-lebaron-town-and-country-inspired-station-wagon",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-cigarette-38-top-gun-inspired-boat",
+      "name": "Unnamed GTA VI Cigarette 38' Top Gun-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-cigarette-38-top-gun-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-class-a-motorhome",
+      "name": "Unnamed GTA VI Class A motorhome",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-class-a-motorhome",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-contender-39st-inspired-boat",
+      "name": "Unnamed GTA VI Contender 39ST-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-contender-39st-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-contender-39st-inspired-police-boat",
+      "name": "Unnamed GTA VI Contender 39ST-inspired police boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-contender-39st-inspired-police-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-convertible",
+      "name": "Unnamed GTA VI convertible",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-convertible",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-crest-kayak",
+      "name": "Unnamed GTA VI Crest kayak",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-crest-kayak",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-crownline-275-ss-inspired-boat",
+      "name": "Unnamed GTA VI Crownline 275 SS-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-crownline-275-ss-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-dive-boat",
+      "name": "Unnamed GTA VI dive boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-dive-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-dodge-dakota-inspired-pickup-truck",
+      "name": "Unnamed GTA VI Dodge Dakota-inspired pickup truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-dodge-dakota-inspired-pickup-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-dodge-durango-inspired-suv",
+      "name": "Unnamed GTA VI Dodge Durango-inspired SUV",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-dodge-durango-inspired-suv",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-eurocopter-ec135-inspired-police-helicopter",
+      "name": "Unnamed GTA VI Eurocopter EC135-inspired police helicopter",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-eurocopter-ec135-inspired-police-helicopter",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-fishing-boat",
+      "name": "Unnamed GTA VI fishing boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-fishing-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-flatbed-trailer",
+      "name": "Unnamed GTA VI flatbed trailer",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-flatbed-trailer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-ford-f-series-inspired-flatbed-truck",
+      "name": "Unnamed GTA VI Ford F-Series-inspired flatbed truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-f-series-inspired-flatbed-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-ford-mustang-inspired-car",
+      "name": "Unnamed GTA VI Ford Mustang-inspired car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-mustang-inspired-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-ford-super-duty-inspired-monster-truck",
+      "name": "Unnamed GTA VI Ford Super Duty-inspired monster truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-super-duty-inspired-monster-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-frauscher-1017-gt-inspired-boat",
+      "name": "Unnamed GTA VI Frauscher 1017 GT-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-frauscher-1017-gt-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-ge-genesis-inspired-locomotive",
+      "name": "Unnamed GTA VI GE Genesis-inspired locomotive",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-ge-genesis-inspired-locomotive",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-highfield-sport-900-inspired-boat",
+      "name": "Unnamed GTA VI Highfield Sport 900-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-highfield-sport-900-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-hitachi-rail-inspired-train",
+      "name": "Unnamed GTA VI Hitachi Rail-inspired train",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-hitachi-rail-inspired-train",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-horizon-pc60-inspired-yacht",
+      "name": "Unnamed GTA VI Horizon PC60-inspired yacht",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-horizon-pc60-inspired-yacht",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-impaler-lx-donked-out-car",
+      "name": "Unnamed GTA VI Impaler LX donked-out car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-impaler-lx-donked-out-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-isuzu-elf-inspired-truck",
+      "name": "Unnamed GTA VI Isuzu Elf-inspired truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-isuzu-elf-inspired-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-jet-ski-trailer",
+      "name": "Unnamed GTA VI jet ski trailer",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-jet-ski-trailer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-lure-predator-boat",
+      "name": "Unnamed GTA VI Lure Predator boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-lure-predator-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-l-rssen-73m-coral-ocean-inspired-yacht",
+      "name": "Unnamed GTA VI Lürssen 73m Coral Ocean-inspired yacht",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-l-rssen-73m-coral-ocean-inspired-yacht",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-mercedes-benz-sprinter-inspired-van",
+      "name": "Unnamed GTA VI Mercedes-Benz Sprinter-inspired van",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercedes-benz-sprinter-inspired-van",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-mercedes-benz-w211-inspired-saloon",
+      "name": "Unnamed GTA VI Mercedes-Benz W211-inspired saloon",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercedes-benz-w211-inspired-saloon",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-mercury-cougar-inspired-car",
+      "name": "Unnamed GTA VI Mercury Cougar-inspired car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercury-cougar-inspired-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-mobility-scooter",
+      "name": "Unnamed GTA VI mobility scooter",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-mobility-scooter",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-new-flyer-xcelsior-inspired-bus",
+      "name": "Unnamed GTA VI New Flyer Xcelsior-inspired bus",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-new-flyer-xcelsior-inspired-bus",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-offshore-supply-ship",
+      "name": "Unnamed GTA VI offshore supply ship",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-offshore-supply-ship",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-panther-inspired-airboat",
+      "name": "Unnamed GTA VI Panther-inspired airboat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-panther-inspired-airboat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-panther-inspired-poach-airboat",
+      "name": "Unnamed GTA VI Panther-inspired POACH airboat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-panther-inspired-poach-airboat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-ram-promaster-inspired-van",
+      "name": "Unnamed GTA VI Ram ProMaster-inspired van",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-ram-promaster-inspired-van",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-rb-s-ii-inspired-coast-guard-boat",
+      "name": "Unnamed GTA VI RB-S II-inspired coast guard boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-rb-s-ii-inspired-coast-guard-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-rb-s-inspired-boat",
+      "name": "Unnamed GTA VI RB-S-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-rb-s-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-rolls-royce-inspired-cabriolet",
+      "name": "Unnamed GTA VI Rolls-Royce-inspired cabriolet",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-rolls-royce-inspired-cabriolet",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sailing-yacht",
+      "name": "Unnamed GTA VI sailing yacht",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sailing-yacht",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sea-ray-350-sundancer-inspired-boat",
+      "name": "Unnamed GTA VI Sea Ray 350 Sundancer-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sea-ray-350-sundancer-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sea-doo-rxt-x-300-inspired-boat",
+      "name": "Unnamed GTA VI Sea-Doo RXT-X 300-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sea-doo-rxt-x-300-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-self-propelled-barge",
+      "name": "Unnamed GTA VI self-propelled barge",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-self-propelled-barge",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sentinel-classic-cabriolet",
+      "name": "Unnamed GTA VI Sentinel Classic cabriolet",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sentinel-classic-cabriolet",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sera-minivan",
+      "name": "Unnamed GTA VI SERA minivan",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sera-minivan",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-shrimp-boat",
+      "name": "Unnamed GTA VI shrimp boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-shrimp-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-skater-388-inspired-boat",
+      "name": "Unnamed GTA VI Skater 388-inspired boat",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-skater-388-inspired-boat",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sovereign-stock-motorcycle",
+      "name": "Unnamed GTA VI Sovereign stock motorcycle",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sovereign-stock-motorcycle",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sports-bike",
+      "name": "Unnamed GTA VI sports bike",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sports-bike",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-sports-car",
+      "name": "Unnamed GTA VI sports car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-sports-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-swamp-buggy",
+      "name": "Unnamed GTA VI swamp buggy",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-swamp-buggy",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-tethered-aerostat-radar-system-inspired-aircraft",
+      "name": "Unnamed GTA VI Tethered Aerostat Radar System-inspired aircraft",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-tethered-aerostat-radar-system-inspired-aircraft",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-tractor-unit",
+      "name": "Unnamed GTA VI tractor unit",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-tractor-unit",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-tulip-m-100-donked-out-car",
+      "name": "Unnamed GTA VI Tulip M-100 donked-out car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-tulip-m-100-donked-out-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-utility-trailer",
+      "name": "Unnamed GTA VI utility trailer",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-utility-trailer",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vapid-cargo-van",
+      "name": "Unnamed GTA VI Vapid cargo van",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-cargo-van",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vapid-donked-out-car",
+      "name": "Unnamed GTA VI Vapid donked-out car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-donked-out-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vapid-ghost-police-car",
+      "name": "Unnamed GTA VI Vapid ghost police car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-ghost-police-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vapid-police-car",
+      "name": "Unnamed GTA VI Vapid police car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-police-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vapid-taxi",
+      "name": "Unnamed GTA VI Vapid taxi",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-taxi",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vcia-train",
+      "name": "Unnamed GTA VI VCIA train",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vcia-train",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-vcmm-train",
+      "name": "Unnamed GTA VI VCMM train",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-vcmm-train",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-verus-lifeguard-atv",
+      "name": "Unnamed GTA VI Verus lifeguard ATV",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-verus-lifeguard-atv",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-viewliner-inspired-railroad-car",
+      "name": "Unnamed GTA VI Viewliner-inspired railroad car",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-viewliner-inspired-railroad-car",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-weazel-news-helicopter",
+      "name": "Unnamed GTA VI Weazel News helicopter",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-weazel-news-helicopter",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/unnamed-gta-vi-willard-station-wagon",
+      "name": "Unnamed GTA VI Willard station wagon",
+      "sourceUrl": "https://gta6databank.com/vehicles/unnamed-gta-vi-willard-station-wagon",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/utility-truck",
+      "name": "Utility Truck",
+      "sourceUrl": "https://gta6databank.com/vehicles/utility-truck",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/vapid-montagne-pickup-lifeguard",
+      "name": "Vapid Montagne Pickup (Lifeguard)",
+      "sourceUrl": "https://gta6databank.com/vehicles/vapid-montagne-pickup-lifeguard",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/walton-l35-stock",
+      "name": "Walton L35 Stock",
+      "sourceUrl": "https://gta6databank.com/vehicles/walton-l35-stock",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/youga",
+      "name": "Youga",
+      "sourceUrl": "https://gta6databank.com/vehicles/youga",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/youga-classic",
+      "name": "Youga Classic",
+      "sourceUrl": "https://gta6databank.com/vehicles/youga-classic",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/zion",
+      "name": "Zion",
+      "sourceUrl": "https://gta6databank.com/vehicles/zion",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    },
+    {
+      "sourceId": "vehicles/zombie-chopper",
+      "name": "Zombie Chopper",
+      "sourceUrl": "https://gta6databank.com/vehicles/zombie-chopper",
+      "status": "unmatched",
+      "exactCandidates": [],
+      "modelCandidates": [],
+      "aliasCandidates": []
+    }
+  ],
+  "unmatchedPlebCards": [],
+  "plebTechnicalUnmapped": [
+    {
+      "sourceId": "pleb-model-2199278415",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1283517198",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-853770131",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1809700924",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-762155323",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3500043213",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-854874145",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3553846961",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3895125590",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-142944341",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3431608412",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-191682468",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2053223216",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1146381369",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-397507576",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1353236194",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2780720188",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2869505028",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1014129074",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3854198872",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1039032026",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1069929536",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-655050863",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3612755468",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3990165190",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-921883343",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2948279460",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4118045627",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3615840845",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2886647452",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3757070668",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1814804319",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4087738880",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-11251904",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3265236814",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-370697029",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-223240013",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-349605904",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-390201602",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2222034228",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4041501422",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1141395928",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3247039025",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1011753235",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2566281822",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1580100790",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3476536515",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-71546100",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4204609637",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1279262537",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-200161421",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1033245328",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-426742808",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3853757601",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4268596747",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3793963399",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2623969160",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-686471183",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-84351789",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3385198849",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1667042960",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-22954029",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-196747873",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3609690755",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1753414259",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-627535535",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-974744810",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1706861089",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1491375716",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1030400667",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-184361638",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-642617954",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-928921017",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2016857647",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3414482729",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1934384720",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2172320429",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2012554641",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-376949689",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3620189254",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2125121012",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1892357555",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3932816511",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-15219735",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-600450546",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3816328113",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4116524922",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2889029532",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3105846962",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3268404772",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3145241962",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1058115860",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2389275091",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4174679674",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3456868130",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-705179744",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3013282534",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2201134234",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1662459206",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2170765704",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2621888548",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2321765560",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2080590691",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1120626392",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3984502180",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2848815781",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1312372630",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-381959445",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1046331671",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-133245055",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1265685543",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1633186549",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3624880708",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3552468748",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-177270108",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2199527893",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1507916787",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-553535011",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-353883353",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2342670834",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1390084576",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3087195462",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3615380086",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3114996886",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3196165219",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-782665360",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1165567697",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3089277354",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4067225593",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1381345079",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3720360830",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2809443750",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3489236715",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1710003798",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3264692260",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3568198617",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4236741777",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1313799734",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2458684348",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-729783779",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-178948931",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2081251261",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2795967114",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2817386317",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-735295558",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-871554725",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1747439474",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3431538667",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-307325676",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1951180813",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3050505892",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-586013744",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1572598970",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-48339065",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2971866336",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2218488798",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2291835998",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1690492079",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-373608885",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3025014225",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3791644980",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3502950090",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2122621503",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1032584156",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3332232840",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2157347750",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3404385519",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2824813139",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4104989034",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1702301202",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3933817762",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3645393925",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3417488910",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-712162987",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3298879562",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3227367393",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-144826658",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4119444210",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1015970717",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-424601897",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1504927500",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1127861609",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-291078405",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1456744817",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-268758436",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-4245851645",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-372621319",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1456336509",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1658341572",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1937616578",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2364918497",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3703451199",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-118333526",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1871995513",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-2398479240",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-1026149675",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-393854451",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3101863448",
+      "candidateIds": []
+    },
+    {
+      "sourceId": "pleb-model-3724934023",
+      "candidateIds": []
+    }
+  ]
+}

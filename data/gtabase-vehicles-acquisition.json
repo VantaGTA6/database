@@ -1,0 +1,473 @@
+{
+  "schemaVersion": "acquisition-1",
+  "sourceCatalog": "https://www.gtabase.com/pt/gta-6/veiculos/",
+  "status": "partial",
+  "records": [
+    {
+      "name": "Truffade Thrax",
+      "manufacturer": "Truffade",
+      "category": "Super",
+      "sourceKey": "thrax",
+      "entityId": "vehicles/truffade-thrax",
+      "variant": false,
+      "baseModel": null,
+      "sourceUrl": "https://www.gtabase.com/pt/veiculos/gta-6/thrax",
+      "realWorldCounterparts": [
+        "Bugatti Divo",
+        "Italdesign Zerouno"
+      ],
+      "registrationPriceUSD": 100000,
+      "statistics": {
+        "speed": 8.7,
+        "offRoadRating": 286,
+        "roadRating": 824
+      },
+      "sourceReportedModelId": "thrax",
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed vehicle.",
+      "notes": "Speed and rating values additionally observed in indexed GTABase catalog."
+    },
+    {
+      "name": "Truffade Andrew Node's Thrax",
+      "manufacturer": "Truffade",
+      "category": "Super",
+      "sourceKey": "andrew-nodes-thrax",
+      "entityId": "vehicles/gtabase-truffade-andrew-node-s-thrax",
+      "variant": true,
+      "baseModel": "Thrax",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/andrew-nodes-thrax",
+      "realWorldCounterparts": [
+        "Bugatti Divo",
+        "Italdesign Zerouno"
+      ],
+      "registrationPriceUSD": 70000,
+      "statistics": {
+        "speed": 9.2,
+        "offRoadRating": 292,
+        "roadRating": 847
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed variant of Thrax.",
+      "notes": "Speed and rating values additionally observed in indexed GTABase catalog."
+    },
+    {
+      "name": "Vapid Dominator",
+      "manufacturer": "Vapid",
+      "category": "Muscle",
+      "sourceKey": "dominator",
+      "entityId": "vehicles/vapid-dominator",
+      "variant": false,
+      "baseModel": null,
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/dominator",
+      "realWorldCounterparts": [
+        "Ford Mustang"
+      ],
+      "registrationPriceUSD": 9900,
+      "statistics": {
+        "speed": 5.6,
+        "acceleration": 6,
+        "roadHandling": 4.4,
+        "offRoadHandling": 3.9,
+        "strength": 3
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed vehicle.",
+      "notes": "Localized model ID omitted: indexed Portuguese text says dominador; technical identity not verified."
+    },
+    {
+      "name": "Vapid Firebug Dominator",
+      "manufacturer": "Vapid",
+      "category": "Muscle",
+      "sourceKey": "firebug-dominator",
+      "entityId": "vehicles/gtabase-vapid-firebug-dominator",
+      "variant": true,
+      "baseModel": "Dominator",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/firebug-dominator",
+      "realWorldCounterparts": [
+        "Ford Mustang"
+      ],
+      "registrationPriceUSD": 2950,
+      "statistics": {
+        "speed": 6.5,
+        "acceleration": 7.2,
+        "roadHandling": 5.2,
+        "offRoadHandling": 4.1,
+        "strength": 3
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed variant of Dominator.",
+      "notes": null
+    },
+    {
+      "name": "Granforma Zorrusso",
+      "manufacturer": "Granforma",
+      "category": "Super",
+      "sourceKey": "zorrusso",
+      "entityId": "vehicles/granforma-zorrusso",
+      "variant": false,
+      "baseModel": null,
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/zorrusso",
+      "realWorldCounterparts": [
+        "Italdesign Zerouno"
+      ],
+      "registrationPriceUSD": 87400,
+      "statistics": {
+        "speed": 7.5,
+        "acceleration": 7.8,
+        "roadHandling": 7.1,
+        "offRoadHandling": 3.8,
+        "strength": 3
+      },
+      "sourceReportedModelId": "zorrusso",
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed vehicle.",
+      "notes": null
+    },
+    {
+      "name": "Granforma Tsunami Zorrusso",
+      "manufacturer": "Granforma",
+      "category": "Super",
+      "sourceKey": "tsunami-zorrusso",
+      "entityId": "vehicles/gtabase-granforma-tsunami-zorrusso",
+      "variant": true,
+      "baseModel": "Zorrusso",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/tsunami-zorrusso",
+      "realWorldCounterparts": null,
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 8.3,
+        "acceleration": 8.6,
+        "roadHandling": 7.3,
+        "offRoadHandling": 3.8,
+        "strength": 4
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed variant of Zorrusso.",
+      "notes": null
+    },
+    {
+      "name": "Piccia Dragon Gate Furia",
+      "manufacturer": "Piccia",
+      "category": "Super",
+      "sourceKey": "dragon-gate-furia",
+      "entityId": "vehicles/gtabase-piccia-dragon-gate-furia",
+      "variant": true,
+      "baseModel": "Furia",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/dragon-gate-furia",
+      "realWorldCounterparts": null,
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 8.5,
+        "acceleration": 8.6,
+        "roadHandling": 7.3,
+        "offRoadHandling": 3.6,
+        "strength": 3
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed variant of Furia.",
+      "notes": null
+    },
+    {
+      "name": "Pegassi Raul's Tempesta",
+      "manufacturer": "Pegassi",
+      "category": "Super",
+      "sourceKey": "rauls-tempesta",
+      "entityId": "vehicles/gtabase-pegassi-raul-s-tempesta",
+      "variant": true,
+      "baseModel": "Tempesta",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/rauls-tempesta",
+      "realWorldCounterparts": [
+        "Lamborghini Huracán/Centenario",
+        "Proposed 2015 Lotus Esprit"
+      ],
+      "registrationPriceUSD": 11600,
+      "statistics": {
+        "speed": 8.1,
+        "acceleration": 8.5,
+        "roadHandling": 6.3,
+        "offRoadHandling": 5.8,
+        "strength": 3
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index excerpt; live detail page not verified",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed variant of Tempesta.",
+      "notes": "Registration price is approximate."
+    },
+    {
+      "name": "Buckingham GILF Windsor",
+      "manufacturer": "Buckingham",
+      "category": "Coupe",
+      "sourceKey": "gilf-windsor",
+      "entityId": "vehicles/gtabase-buckingham-gilf-windsor",
+      "variant": true,
+      "baseModel": "Windsor Drop",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/gilf-windsor",
+      "realWorldCounterparts": [
+        "Rolls-Royce Ghost",
+        "Rolls-Royce Dawn"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 6.0,
+        "acceleration": 6.9,
+        "roadHandling": 4.6,
+        "offRoadHandling": 4.4,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public detail page",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "notes": "GILF heading; MILF appears in body; same source URL, not a second model"
+    },
+    {
+      "name": "Benefactor Freddie's Dubsta",
+      "manufacturer": "Benefactor",
+      "category": "SUV",
+      "sourceKey": "freddies-dubsta",
+      "entityId": "vehicles/gtabase-benefactor-freddie-s-dubsta",
+      "variant": true,
+      "baseModel": "Dubsta",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/freddies-dubsta",
+      "realWorldCounterparts": [
+        "Mercedes-Benz G-Class"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 6.5,
+        "acceleration": 7.6,
+        "roadHandling": 3.9,
+        "offRoadHandling": 5.0,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public detail page",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Dubsta.",
+      "notes": null
+    },
+    {
+      "name": "Declasse Caliente Picador",
+      "manufacturer": "Declasse",
+      "category": "Muscle",
+      "sourceKey": "caliente-picador",
+      "entityId": "vehicles/gtabase-declasse-caliente-picador",
+      "variant": true,
+      "baseModel": "Picador '72",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/caliente-picador",
+      "realWorldCounterparts": [
+        "Chevrolet El Camino"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 6.6,
+        "offRoadRating": 369,
+        "roadRating": 549
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index; detail open failed",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Picador '72.",
+      "notes": null
+    },
+    {
+      "name": "Benefactor Fatstaks Dubsta",
+      "manufacturer": "Benefactor",
+      "category": "SUV",
+      "sourceKey": "fatstaks-dubsta",
+      "entityId": "vehicles/gtabase-benefactor-fatstaks-dubsta",
+      "variant": true,
+      "baseModel": "Dubsta",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/fatstaks-dubsta",
+      "realWorldCounterparts": [
+        "Mercedes-Benz G-Class"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 6.2,
+        "acceleration": 7.2,
+        "roadHandling": 4.0,
+        "offRoadHandling": 4.4,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public detail page",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Dubsta.",
+      "notes": null
+    },
+    {
+      "name": "Benefactor Gilded Dubsta",
+      "manufacturer": "Benefactor",
+      "category": "SUV",
+      "sourceKey": "gilded-dubsta",
+      "entityId": "vehicles/gtabase-benefactor-gilded-dubsta",
+      "variant": true,
+      "baseModel": "Dubsta",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/gilded-dubsta",
+      "realWorldCounterparts": [
+        "Mercedes-Benz G-Class"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 4.7,
+        "acceleration": 5.5,
+        "roadHandling": 3.9,
+        "offRoadHandling": 5.0,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public detail page",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Dubsta.",
+      "notes": null
+    },
+    {
+      "name": "Benefactor Red Queen Dubsta",
+      "manufacturer": "Benefactor",
+      "category": "SUV",
+      "sourceKey": "red-queen-dubsta",
+      "entityId": "vehicles/gtabase-benefactor-red-queen-dubsta",
+      "variant": true,
+      "baseModel": "Dubsta",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/red-queen-dubsta",
+      "realWorldCounterparts": [
+        "Mercedes-Benz G-Class"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 4.7,
+        "acceleration": 5.5,
+        "roadHandling": 3.9,
+        "offRoadHandling": 5.0,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index; detail open failed",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Dubsta.",
+      "notes": null
+    },
+    {
+      "name": "Buckingham Gold Scarab Windsor",
+      "manufacturer": "Buckingham",
+      "category": "Coupe",
+      "sourceKey": "gold-scarab-windsor",
+      "entityId": "vehicles/gtabase-buckingham-gold-scarab-windsor",
+      "variant": true,
+      "baseModel": "Windsor Drop",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/gold-scarab-windsor",
+      "realWorldCounterparts": [
+        "Rolls-Royce Ghost",
+        "Rolls-Royce Dawn"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 6.0,
+        "acceleration": 6.9,
+        "roadHandling": 4.6,
+        "offRoadHandling": 4.3,
+        "strength": 3.0
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index; detail open failed",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "notes": null
+    },
+    {
+      "name": "Buckingham Bourbon Windsor",
+      "manufacturer": "Buckingham",
+      "category": "Coupe",
+      "sourceKey": "bourbon-windsor",
+      "entityId": "vehicles/gtabase-buckingham-bourbon-windsor",
+      "variant": true,
+      "baseModel": "Windsor Drop",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/bourbon-windsor",
+      "realWorldCounterparts": [
+        "Rolls-Royce Ghost",
+        "Rolls-Royce Dawn"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {
+        "speed": 7.3,
+        "acceleration": 7.3,
+        "roadHandling": 4.0,
+        "offRoadHandling": 4.6,
+        "strength": 4.8
+      },
+      "sourceReportedModelId": null,
+      "sourceAccess": "public detail page",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Windsor Drop.",
+      "notes": null
+    },
+    {
+      "name": "Annis Yago's Elegy",
+      "manufacturer": "Annis",
+      "category": "Coupe",
+      "sourceKey": "yagos-elegy",
+      "entityId": "vehicles/gtabase-annis-yago-s-elegy",
+      "variant": true,
+      "baseModel": "Elegy '90",
+      "sourceUrl": "https://www.gtabase.com/pt/gta-6/veiculos/yagos-elegy",
+      "realWorldCounterparts": [
+        "Nissan Skyline GT-R"
+      ],
+      "registrationPriceUSD": null,
+      "statistics": {},
+      "sourceReportedModelId": null,
+      "sourceAccess": "public search index; detail open failed",
+      "imageReferences": [],
+      "imageLicensingStatus": "permission-unverified",
+      "collectedAt": "2026-12-11",
+      "description": "Community-listed named variant of Elegy '90.",
+      "notes": null
+    }
+  ]
+}

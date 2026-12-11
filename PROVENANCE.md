@@ -16,3 +16,11 @@ The seven existing official character records retain their IDs and sources. The 
 ## Peds audit ? 2026-12-10
 
 The Peds batch contains seven corrected officially depicted named characters and eight new officially credited named characters. It does not assert ambient NPC status, animal ped presence, model IDs, hashes or Explorer compatibility. Macca the Gator and Chunkee the Manatee are credited as in-universe TV-show characters; they are not treated as animal peds without evidence of world-entity presence. See research/peds-audit-2026-12-10.md.
+
+## Vehicles editorial review - 2026-12-11
+
+Six official Rockstar media/add-on labels are separate from fifteen ordinary-model labels selected from Pleb Masters VI and individual GTABase indexed page titles. The latter are community listings, not official confirmations. Pleb Masters and its associated JSON documentation are not independent evidence; GTABase's upstream provenance for each item has not been established. The complete GTABase pages could not be retrieved in this review; only the indexed titles/snippets were inspected. No mass data or assets were imported. Only minimal names and original descriptions are stored. Exact game class, internal name, hash, availability, version, compatibility and variant relationships are not asserted. No Standout variant was intentionally added. Ganado Retro Build and eight preliminary frame observations remain outside this dataset; Airboat 09 is a community listing, not a confirmation of the earlier trailer observation. Full model/variant coverage requires a permitted and auditable source.
+
+## Pleb Masters VI catalog expansion - 2026-12-11
+
+Source: https://vi.plebmasters.de/vehicles and https://vi.plebmasters.de/weapons. Single-source catalog facts (names, manufacturer in display label, class) are separate from earlier official and two-catalog entries. No images, guides, map data, source prose, technical identifiers or stats were copied. Source cards accessed via indexed public pages; direct request returned 403. Repeated indistinguishable labels are collapsed; full model/variant coverage is not established. The source explicitly excludes bulk copying pictures, guides and map data. Credit Pleb Masters: VI.
