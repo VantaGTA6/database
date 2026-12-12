@@ -42,7 +42,7 @@ def evidence(items):
         public_url(e["url"])
         require(e["level"]!="unverified","Unverified evidence")
         datetime.date.fromisoformat(e["accessedAt"])
-COMMUNITY_ALLOWED={"vi.plebmasters.de","www.gtabase.com","gtabase.com"}
+COMMUNITY_ALLOWED={"gta6databank.com","vi.plebmasters.de","www.gtabase.com","gtabase.com"}
 def community_reference(ref):
     p=urlsplit(ref["url"])
     require(p.scheme=="https" and p.hostname in COMMUNITY_ALLOWED and not p.username and not p.password and not p.query and not p.fragment and not p.port,"Unapproved community reference")
@@ -82,12 +82,13 @@ def build():
             require(r["category"] in ("vehicles","weapons") and r["pedKind"] is None,"Catalog category")
             require(r["evidenceLevel"]=="community-listed" and r["presence"]["status"]=="community-listed","Catalog evidence level")
             require(all(r[f] is None for f in ("internalName","hash","gameVersion","availability","technicalIdentification","toolCompatibility")) and not r["aliases"],"No technical claims from catalog")
-            require(r["gameClass"] is not None and len(ev)==1,"Catalog class and source required")
+            databank=(r["category"]=="vehicles" and len(ev)==1 and re.fullmatch(r"https://gta6databank[.]com/vehicles/[a-z0-9-]+",ev[0]["url"]) is not None)
+            require(len(ev)==1 and (databank or r["gameClass"] is not None),"Catalog class and source required")
             for e in ev:
                 source=urlsplit(e["url"])
                 gtabase_detail=(r["category"]=="vehicles" and source.scheme=="https" and source.netloc=="www.gtabase.com" and not source.query and not source.fragment and re.fullmatch(r"/pt/(?:gta-6/veiculos|veiculos/gta-6)/[a-z0-9-]+/?",source.path) is not None)
-                require((e["url"] in ("https://vi.plebmasters.de/"+r["category"],"https://www.gtabase.com/gta-6/"+r["category"]+"/") or gtabase_detail) and e["level"]=="community-listed","Catalog source")
-                require(set(e["supports"])=={"displayName","presence","recordType","gameClass"},"Catalog fields")
+                require((e["url"] in ("https://vi.plebmasters.de/"+r["category"],"https://www.gtabase.com/gta-6/"+r["category"]+"/") or gtabase_detail or databank) and e["level"]=="community-listed","Catalog source")
+                require(set(e["supports"])==({"displayName","presence","recordType"} | ({"gameClass"} if r["gameClass"] is not None else set())),"Catalog fields")
                 datetime.date.fromisoformat(e["accessedAt"])
         else:
             evidence(ev)
@@ -127,7 +128,7 @@ def build():
             require(r["evidenceLevel"]=="community-corroborated" and r["presence"]["status"]=="community-listed","Community listing level mismatch")
             require(all(r[field] is None for field in ("internalName","hash","gameVersion","availability","gameClass","technicalIdentification","toolCompatibility")) and not r["aliases"],"Community listing cannot establish technical fields or aliases")
         if "communityReferences" in r:
-            require(r["category"]=="vehicles" and record_type=="official-vehicle-label","Community references enabled only for Vehicles")
+            require(r["category"] in ("vehicles","weapons"),"Catalog references only")
             for ref in r["communityReferences"]:
                 community_reference(ref)
         require(any("recordType" in e["supports"] for e in ev),"Missing record type provenance")
@@ -165,6 +166,15 @@ def build():
     require(len({r["sourceUrl"] for r in acquisition["records"]})==len(acquisition["records"]),"Duplicate acquisition URL")
     require(all(r["entityId"] in seen and not r["imageReferences"] and r["imageLicensingStatus"]=="permission-unverified" for r in acquisition["records"]),"Unlinked or unapproved acquisition metadata")
     shutil.copyfile(ROOT/"data/gtabase-vehicles-acquisition.json",out/"exports/gtabase-vehicles-acquisition.json")
+    photos={}
+    for row in load("data/vehicles-image-manifest.json")["records"]:
+        for rel in row["importedFiles"]:
+            rid=row["entityId"]
+            require(rid in seen and re.fullmatch("vehicles/[a-z0-9-]+",rid) and rel=="media/"+rid+".webp","Invalid vehicle image")
+            (out/rel).parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(ROOT/"site"/rel,out/rel)
+            photos[rid]=rel
+    (out/"data/photos.json").write_text(json.dumps(photos),encoding="utf8")
     fields=list(load("schema/entities-v1.3.json")["properties"]["records"]["items"]["properties"])
     with (out/"exports/entities.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader()

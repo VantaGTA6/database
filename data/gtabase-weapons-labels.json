@@ -1,0 +1,926 @@
+{
+ "source": "https://www.gtabase.com/gta-6/weapons/",
+ "accessedAt": "2026-12-12",
+ "fields": [
+  "fictionalLabel",
+  "catalogClass"
+ ],
+ "records": [
+  [
+   "Duke Arms 556 Assault Rifle",
+   "Assault Rifles"
+  ],
+  [
+   "Duke Arms 1922",
+   "Handguns"
+  ],
+  [
+   "Hawk & Little .38",
+   "Handguns"
+  ],
+  [
+   "Scorpio Akulus",
+   "Handguns"
+  ],
+  [
+   "Aluminum Bat",
+   "Melee"
+  ],
+  [
+   "Scorpio Assassin Nipper .38",
+   "Handguns"
+  ],
+  [
+   "Girardi AZ1200",
+   "Shotguns"
+  ],
+  [
+   "Shrewsbury Backdoor Hobo",
+   "Shotguns"
+  ],
+  [
+   "Bae-Luxe's Bat",
+   "Melee"
+  ],
+  [
+   "Wortham Bae-Luxe's W-10",
+   "SMG"
+  ],
+  [
+   "Baseball Bat",
+   "Melee"
+  ],
+  [
+   "Fortune & Son Basher Gorse 425",
+   "Shotguns"
+  ],
+  [
+   "Basketball",
+   "Throwable"
+  ],
+  [
+   "Baton",
+   "Melee"
+  ],
+  [
+   "Fairview Black Eagle Import Kalinga .50",
+   "Handguns"
+  ],
+  [
+   "Hillinger Black Eagle Import M306 TMR",
+   "Tactical Rifles"
+  ],
+  [
+   "Hillinger Boomer",
+   "Launchers"
+  ],
+  [
+   "Duke Arms Brainwasher 1922",
+   "Handguns"
+  ],
+  [
+   "Brass Knuckles",
+   "Melee"
+  ],
+  [
+   "Duke Arms Brian's 1922",
+   "Handguns"
+  ],
+  [
+   "Girardi Bruiser Super400",
+   "Shotguns"
+  ],
+  [
+   "Arras Bullhead Speargun",
+   "Throwable"
+  ],
+  [
+   "Buntosaurus Bat",
+   "Melee"
+  ],
+  [
+   "Bushcraft Knife",
+   "Melee"
+  ],
+  [
+   "Klose Caminos Signature K17",
+   "Handguns"
+  ],
+  [
+   "Candy Suxxx Bat",
+   "Melee"
+  ],
+  [
+   "Hawk & Little Cargo H&L .38",
+   "Handguns"
+  ],
+  [
+   "Chef's Knife",
+   "Melee"
+  ],
+  [
+   "Wortham Chromium W-10",
+   "SMG"
+  ],
+  [
+   "BZI Chronic Vatra",
+   "SMG"
+  ],
+  [
+   "Cleaver",
+   "Melee"
+  ],
+  [
+   "Club Hammer",
+   "Melee"
+  ],
+  [
+   "Duke Arms Clunker 556",
+   "Assault Rifles"
+  ],
+  [
+   "Duke Arms Cockroach Xtreme 556",
+   "Assault Rifles"
+  ],
+  [
+   "Duke Arms Cold War 556",
+   "Assault Rifles"
+  ],
+  [
+   "Combat Knife",
+   "Melee"
+  ],
+  [
+   "Goodwin Comshot 12",
+   "Shotguns"
+  ],
+  [
+   "Zhang Wu Conspiracist Type 9",
+   "SMG"
+  ],
+  [
+   "Fairview Convict Kalinga .50",
+   "Handguns"
+  ],
+  [
+   "Wortham Copperheads W-14",
+   "Tactical Rifles"
+  ],
+  [
+   "Duke Arms Couch Potato Mustang .357",
+   "Handguns"
+  ],
+  [
+   "Fortune & Son CPD Moreland 850",
+   "Shotguns"
+  ],
+  [
+   "Vom Feuer Crabshack VF5",
+   "SMG"
+  ],
+  [
+   "Crowbar",
+   "Melee"
+  ],
+  [
+   "Shrewsbury Cruel Huntsman's SM-69",
+   "Sniper Rifles"
+  ],
+  [
+   "Cursed Knife",
+   "Melee"
+  ],
+  [
+   "Shrewsbury Darknite Drifter",
+   "Shotguns"
+  ],
+  [
+   "Schlamm Dazzler DW-9",
+   "SMG"
+  ],
+  [
+   "Duke Arms Deadringer 1922",
+   "Handguns"
+  ],
+  [
+   "Shrewsbury Dirty Drifter",
+   "Shotguns"
+  ],
+  [
+   "Diving Knife",
+   "Melee"
+  ],
+  [
+   "Hawk & Little Donnie's H&L .38",
+   "Handguns"
+  ],
+  [
+   "Donnie's Knife",
+   "Melee"
+  ],
+  [
+   "BZI Double Cross Vatra",
+   "SMG"
+  ],
+  [
+   "Shrewsbury Drifter",
+   "Shotguns"
+  ],
+  [
+   "Kozlov Drug Mule KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Schlamm DRX",
+   "Handguns"
+  ],
+  [
+   "Deever Tech DSG",
+   "SMG"
+  ],
+  [
+   "Klose Dumpster K17 MCD",
+   "Handguns"
+  ],
+  [
+   "Girardi Duval Signature ES9",
+   "Handguns"
+  ],
+  [
+   "Schlamm DW-9",
+   "SMG"
+  ],
+  [
+   "Klose DWNPLY's K17",
+   "Handguns"
+  ],
+  [
+   "Easter Egg",
+   "Throwable"
+  ],
+  [
+   "EDC Knife",
+   "Melee"
+  ],
+  [
+   "Klose EJ's K17",
+   "Handguns"
+  ],
+  [
+   "Deever Tech Eris Fresh DSG",
+   "SMG"
+  ],
+  [
+   "Girardi ES18",
+   "Handguns"
+  ],
+  [
+   "Girardi ES9",
+   "Handguns"
+  ],
+  [
+   "Explorer's Knife",
+   "Melee"
+  ],
+  [
+   "Fairview FF-50",
+   "Sniper Rifles"
+  ],
+  [
+   "Fairview FF-SR",
+   "Sniper Rifles"
+  ],
+  [
+   "Shrewsbury FIB SM-69",
+   "Sniper Rifles"
+  ],
+  [
+   "Fillet Knife",
+   "Melee"
+  ],
+  [
+   "Kozlov Final Chapter KVGA-12",
+   "Shotguns"
+  ],
+  [
+   "Mason & Keen Final Chapter Shortstraw",
+   "Shotguns"
+  ],
+  [
+   "Fortune & Son Fincredible Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Shrewsbury Firebreak SM-69",
+   "Sniper Rifles"
+  ],
+  [
+   "Flash Grenade",
+   "Throwable"
+  ],
+  [
+   "Arras Flasher (Flare Gun)",
+   "Handguns"
+  ],
+  [
+   "Football",
+   "Throwable"
+  ],
+  [
+   "ADB FRA",
+   "Assault Rifles"
+  ],
+  [
+   "Frag Grenade",
+   "Throwable"
+  ],
+  [
+   "Goodwin Francisco's LMG 6",
+   "LMG"
+  ],
+  [
+   "Schlamm Furry DW-9",
+   "SMG"
+  ],
+  [
+   "Gas Can",
+   "Throwable"
+  ],
+  [
+   "Fairview Gil's Kalinga .50",
+   "Handguns"
+  ],
+  [
+   "Deever Tech GLR40",
+   "Launchers"
+  ],
+  [
+   "Golf Club",
+   "Melee"
+  ],
+  [
+   "Fortune & Son Gorse 425",
+   "Shotguns"
+  ],
+  [
+   "Duke Arms GRX 556",
+   "Assault Rifles"
+  ],
+  [
+   "ADB Guardia Brothers FRA",
+   "Assault Rifles"
+  ],
+  [
+   "Vom Feuer Guardia Brothers VF5",
+   "SMG"
+  ],
+  [
+   "Shrewsbury Gun Nut SMS-01",
+   "Sniper Rifles"
+  ],
+  [
+   "Fortune & Son Gutterball Moreland 850",
+   "Shotguns"
+  ],
+  [
+   "Hauners H-AT",
+   "Launchers"
+  ],
+  [
+   "Hammer",
+   "Melee"
+  ],
+  [
+   "Hillinger Heathen",
+   "Assault Rifles"
+  ],
+  [
+   "Heavy-Duty Blade (Machete)",
+   "Melee"
+  ],
+  [
+   "Goodwin Hellspawn Comshot 12",
+   "Shotguns"
+  ],
+  [
+   "Kozlov Hind",
+   "Assault Rifles"
+  ],
+  [
+   "Shrewsbury Hobo",
+   "Shotguns"
+  ],
+  [
+   "Duke Arms Honky Tonk Mustang .357",
+   "Handguns"
+  ],
+  [
+   "Girardi Hostile Super400",
+   "Shotguns"
+  ],
+  [
+   "Fortune & Son Hunter's Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Hunting Knife",
+   "Melee"
+  ],
+  [
+   "Shrewsbury IAA SMS-01",
+   "Sniper Rifles"
+  ],
+  [
+   "Fairview Internal Affairs FF-SR",
+   "Sniper Rifles"
+  ],
+  [
+   "Wortham Iron & Oak WCR1",
+   "Handguns"
+  ],
+  [
+   "Fairview Island Poacher FF-50",
+   "Sniper Rifles"
+  ],
+  [
+   "Hawk & Little Jack Sheepe H&L .38",
+   "Handguns"
+  ],
+  [
+   "Klose K17",
+   "Handguns"
+  ],
+  [
+   "Klose K17 MCD",
+   "Handguns"
+  ],
+  [
+   "Fairview Kalinga .50",
+   "Handguns"
+  ],
+  [
+   "Shrewsbury Killtelligence SM-69",
+   "Sniper Rifles"
+  ],
+  [
+   "Scorpio Kingfishers Akulus",
+   "Handguns"
+  ],
+  [
+   "Fortune & Son Kingfishers Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Wortham Kingfishers W-22",
+   "Sniper Rifles"
+  ],
+  [
+   "Hillinger Kingpin Heathen",
+   "Assault Rifles"
+  ],
+  [
+   "Hawk & Little Knife",
+   "Melee"
+  ],
+  [
+   "Duke Arms Kolt & Associates 556",
+   "Assault Rifles"
+  ],
+  [
+   "BZI Kolt & Associates Vatra",
+   "SMG"
+  ],
+  [
+   "Kozlov KVGA-12",
+   "Shotguns"
+  ],
+  [
+   "Kozlov KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Kozlov La Polilla Negra KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Vom Feuer La Polilla Negra VF-G1",
+   "Assault Rifles"
+  ],
+  [
+   "Fortune & Son Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Kozlov Little Cuba Hind",
+   "Assault Rifles"
+  ],
+  [
+   "Wortham Little Friend W-10",
+   "SMG"
+  ],
+  [
+   "Goodwin LMG 6",
+   "LMG"
+  ],
+  [
+   "Mason & Keen Longshot",
+   "Shotguns"
+  ],
+  [
+   "Scorpio Low Point Nipper .38",
+   "Handguns"
+  ],
+  [
+   "Hawk & Little Lyle's H&L .38",
+   "Handguns"
+  ],
+  [
+   "Hillinger M306",
+   "Tactical Rifles"
+  ],
+  [
+   "Hillinger M306 TMR",
+   "Tactical Rifles"
+  ],
+  [
+   "ADB M350",
+   "LMG"
+  ],
+  [
+   "Scorpio Mahi Nipper .38",
+   "Handguns"
+  ],
+  [
+   "Mallet",
+   "Melee"
+  ],
+  [
+   "Shrewsbury Marabunta Grande Hobo",
+   "Shotguns"
+  ],
+  [
+   "Kozlov Marabunta Grande KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Zhang Wu Marabunta Grande Type 9",
+   "SMG"
+  ],
+  [
+   "Duke Arms Martha's 1922",
+   "Handguns"
+  ],
+  [
+   "Hawk & Little Mediator",
+   "Tactical Rifles"
+  ],
+  [
+   "Goodwin Mercenary LMG 6",
+   "LMG"
+  ],
+  [
+   "Vom Feuer Midlife Crisis VF5",
+   "SMG"
+  ],
+  [
+   "Mini Football",
+   "Throwable"
+  ],
+  [
+   "Fortune & Son Mister Mangrove Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Molotov",
+   "Throwable"
+  ],
+  [
+   "Duke Arms Money Bag 1922",
+   "Handguns"
+  ],
+  [
+   "Wortham Moneymaker W-10",
+   "SMG"
+  ],
+  [
+   "Duke Arms Monty's 1922",
+   "Handguns"
+  ],
+  [
+   "Fortune & Son Moreland 850",
+   "Shotguns"
+  ],
+  [
+   "Hawk & Little Morgan Revolver",
+   "Handguns"
+  ],
+  [
+   "Wortham Mossy Mediator",
+   "Sniper Rifles"
+  ],
+  [
+   "Duke Arms Mustang .357",
+   "Handguns"
+  ],
+  [
+   "Zhang Wu Neon Sunset Type 9",
+   "SMG"
+  ],
+  [
+   "Kozlov Nightmare KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Scorpio Nipper .38",
+   "Handguns"
+  ],
+  [
+   "Klose Nite Raptor K17",
+   "Handguns"
+  ],
+  [
+   "Girardi Nitepower AZ1200",
+   "Shotguns"
+  ],
+  [
+   "ADB PD-90",
+   "SMG"
+  ],
+  [
+   "Kozlov Pete's KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Pipe",
+   "Melee"
+  ],
+  [
+   "Pipe Wrench",
+   "Melee"
+  ],
+  [
+   "Deever Tech Pocketblast DSG",
+   "SMG"
+  ],
+  [
+   "Pool Cue",
+   "Melee"
+  ],
+  [
+   "Klose PTT Youngin$ K17",
+   "Handguns"
+  ],
+  [
+   "Girardi Quarter Mile ES9",
+   "Handguns"
+  ],
+  [
+   "Duke Arms Raul's 1922",
+   "Handguns"
+  ],
+  [
+   "Duke Arms Raul's CQB 556",
+   "Assault Rifles"
+  ],
+  [
+   "Duke Arms Raul's Heist 556",
+   "Assault Rifles"
+  ],
+  [
+   "Wortham Redneck W-22",
+   "Sniper Rifles"
+  ],
+  [
+   "Hawk & Little Ride Free H&L .38",
+   "Handguns"
+  ],
+  [
+   "Schlamm Rogue Alpha DRX",
+   "Handguns"
+  ],
+  [
+   "Wortham Roxy's W-10",
+   "SMG"
+  ],
+  [
+   "Duke Arms Russo's 1922",
+   "Handguns"
+  ],
+  [
+   "Fortune & Son San4San Gorse 425",
+   "Shotguns"
+  ],
+  [
+   "Klose San4San K17",
+   "Handguns"
+  ],
+  [
+   "Kozlov San4San KZ-59",
+   "Assault Rifles"
+  ],
+  [
+   "Girardi Sand Storm ES9",
+   "Handguns"
+  ],
+  [
+   "Vom Feuer Scrapper VF5C",
+   "SMG"
+  ],
+  [
+   "Wortham Shack Attack W-14",
+   "Tactical Rifles"
+  ],
+  [
+   "Shark Knife",
+   "Melee"
+  ],
+  [
+   "Coil Shocker",
+   "Handguns"
+  ],
+  [
+   "Mason & Keen Shortstraw",
+   "Shotguns"
+  ],
+  [
+   "Shovel",
+   "Melee"
+  ],
+  [
+   "Sledgehammer",
+   "Melee"
+  ],
+  [
+   "Shrewsbury SM-69",
+   "Sniper Rifles"
+  ],
+  [
+   "Shrewsbury SMS-01",
+   "Sniper Rifles"
+  ],
+  [
+   "Fortune & Son Smuggler Gorse 425",
+   "Shotguns"
+  ],
+  [
+   "Soldier's Combat Knife",
+   "Melee"
+  ],
+  [
+   "Spade",
+   "Melee"
+  ],
+  [
+   "BZI Spangled Vatra",
+   "SMG"
+  ],
+  [
+   "Duke Arms Star Spangled 556",
+   "Assault Rifles"
+  ],
+  [
+   "Sticky Bomb",
+   "Throwable"
+  ],
+  [
+   "Klose Stoner K17 MCD",
+   "Handguns"
+  ],
+  [
+   "Girardi Super400",
+   "Shotguns"
+  ],
+  [
+   "Survival Knife",
+   "Melee"
+  ],
+  [
+   "Scorpio Swamp Bait Akulus",
+   "Handguns"
+  ],
+  [
+   "Switchblade",
+   "Melee"
+  ],
+  [
+   "Tallaloko Knife",
+   "Melee"
+  ],
+  [
+   "Tennis Racket",
+   "Melee"
+  ],
+  [
+   "Girardi The Guardian ES18",
+   "Handguns"
+  ],
+  [
+   "Schlamm The Patriarch DRX",
+   "Handguns"
+  ],
+  [
+   "Duke Arms The Silver 1922",
+   "Handguns"
+  ],
+  [
+   "Girardi Throttler Verro",
+   "Shotguns"
+  ],
+  [
+   "Torque Wrench",
+   "Melee"
+  ],
+  [
+   "Scorpio Turnt Nipper .38",
+   "Handguns"
+  ],
+  [
+   "Fortune & Son Twin's Laird 350",
+   "Sniper Rifles"
+  ],
+  [
+   "Zhang Wu Type 9",
+   "SMG"
+  ],
+  [
+   "Wortham Tyrone's W-10",
+   "SMG"
+  ],
+  [
+   "Unarmed (Fist)",
+   "Melee"
+  ],
+  [
+   "Goodwin Unpacked Comshot 12",
+   "Shotguns"
+  ],
+  [
+   "BZI Vatra",
+   "SMG"
+  ],
+  [
+   "Vegetable Knife",
+   "Melee"
+  ],
+  [
+   "Girardi Verro",
+   "Shotguns"
+  ],
+  [
+   "Vom Feuer VF-G1",
+   "Assault Rifles"
+  ],
+  [
+   "Vom Feuer VF5",
+   "SMG"
+  ],
+  [
+   "Vom Feuer VF5C",
+   "SMG"
+  ],
+  [
+   "Hillinger Vice City Heathen",
+   "Assault Rifles"
+  ],
+  [
+   "Volleyball",
+   "Throwable"
+  ],
+  [
+   "Wortham W-10",
+   "SMG"
+  ],
+  [
+   "Wortham W-14",
+   "Tactical Rifles"
+  ],
+  [
+   "Wortham W-22",
+   "Sniper Rifles"
+  ],
+  [
+   "Fortune & Son Watcher Pro Moreland 850",
+   "Shotguns"
+  ],
+  [
+   "Wortham WCR1",
+   "Handguns"
+  ],
+  [
+   "Wheee Disc",
+   "Throwable"
+  ],
+  [
+   "Mason & Keen Woodhatch Longshot",
+   "Shotguns"
+  ],
+  [
+   "Wrench",
+   "Melee"
+  ],
+  [
+   "Scorpio Zodiac Nipper .38",
+   "Handguns"
+  ]
+ ]
+}

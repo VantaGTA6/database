@@ -5193,6 +5193,2302 @@
         }
       ],
       "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-alpha",
+      "name": "Albany Alpha",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/alpha",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-avarus",
+      "name": "Liberty City Cycles Avarus",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/avarus",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-benson",
+      "name": "Vapid Benson",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/benson",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-biff",
+      "name": "HVY Biff",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/biff",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-bison-1800-police",
+      "name": "Bravado Bison 1800 (Police)",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/bison-1800-police",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-bison-900-95",
+      "name": "Bravado Bison 900 '95",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/bison-900-95",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-blazer",
+      "name": "Nagasaki Blazer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/blazer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-bmx",
+      "name": "PED Cycles BMX",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/bmx",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-boat-trailer",
+      "name": "Boat Trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/boat-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-btn-delmar",
+      "name": "BTN Delmar",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/btn-delmar",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-buccaneer-custom",
+      "name": "Albany Buccaneer Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/buccaneer-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-buffalo",
+      "name": "Bravado Buffalo",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/buffalo",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-buffalo-stx",
+      "name": "Bravado Buffalo STX",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/buffalo-stx",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-buffalo-stx-pursuit",
+      "name": "Bravado Buffalo STX Pursuit",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/buffalo-stx-pursuit",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-buzzard-attack-chopper",
+      "name": "Nagasaki Buzzard Attack Chopper",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/buzzard-attack-chopper",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-cheetah-classic",
+      "name": "Grotti Cheetah Classic",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/cheetah-classic",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-chino",
+      "name": "Vapid Chino",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/chino",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-chino-custom",
+      "name": "Vapid Chino Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/chino-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-comet-retro-custom",
+      "name": "Pfister Comet Retro Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/comet-retro-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-comet-s2-cabrio",
+      "name": "Pfister Comet S2 Cabrio",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/comet-s2-cabrio",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-contender",
+      "name": "Vapid Contender",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/contender",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-creado",
+      "name": "Creado",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/creado",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-cruiser",
+      "name": "PED Cycles Cruiser",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/cruiser",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-df8-90",
+      "name": "Imponte DF8-90",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/df8-90",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-dinghy",
+      "name": "Nagasaki Dinghy",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/dinghy",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-dominator-gtx",
+      "name": "Vapid Dominator GTX",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/dominator-gtx",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-duster",
+      "name": "Western Company Duster",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/duster",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-elegy-retro-custom",
+      "name": "Annis Elegy Retro Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/elegy-retro-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-faggio",
+      "name": "Faggio",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/faggio",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-freight-train",
+      "name": "Freight Train",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/freight-train",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-furia",
+      "name": "Grotti Furia",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/furia",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-gauntlet-classic-custom",
+      "name": "Bravado Gauntlet Classic Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/gauntlet-classic-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-gauntlet-interceptor",
+      "name": "Bravado Gauntlet Interceptor",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/gauntlet-interceptor",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-impaler-lx",
+      "name": "Declasse Impaler LX",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/impaler-lx",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-infernus-classic",
+      "name": "Pegassi Infernus Classic",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/infernus-classic",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-ingot",
+      "name": "Vulcar Ingot",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/ingot",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-itali-gto",
+      "name": "Grotti Itali GTO",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/itali-gto",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-jet",
+      "name": "Jet",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/jet",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-journey-ii",
+      "name": "Zirconium Journey II",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/journey-ii",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-locust",
+      "name": "Ocelot Locust",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/locust",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-mammatus",
+      "name": "Jobuilt Mammatus",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/mammatus",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-minivan",
+      "name": "Vapid Minivan",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/minivan",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-mixer",
+      "name": "HVY Mixer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/mixer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-montagne-police",
+      "name": "Vapid Montagne (police)",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/montagne-police",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-montagne-unmarked",
+      "name": "Vapid Montagne (unmarked)",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/montagne-unmarked",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-moonbeam",
+      "name": "Declasse Moonbeam",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/moonbeam",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-nimbus",
+      "name": "Buckingham Nimbus",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/nimbus",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-novak",
+      "name": "Lampadati Novak",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/novak",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-outlaw",
+      "name": "Nagasaki Outlaw",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/outlaw",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-paragon-r",
+      "name": "Ascot Paragon R",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/paragon-r",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-phantom",
+      "name": "Jobuilt Phantom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/phantom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-police-cruiser",
+      "name": "Bravado Police Cruiser",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/police-cruiser",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-police-cruiser-2",
+      "name": "Vapid Police Cruiser",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/police-cruiser-2",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-primo-custom",
+      "name": "Albany Primo Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/primo-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-reef-clipper-ii",
+      "name": "Reef Clipper II",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/reef-clipper-ii",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-regina",
+      "name": "Regina",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/regina",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-riata-classic",
+      "name": "Vapid Riata Classic",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/riata-classic",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-rolls-royce-cullinan-inspired-car",
+      "name": "Rolls-Royce Cullinan-inspired car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/rolls-royce-cullinan-inspired-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-rumpo-custom",
+      "name": "Bravado Rumpo Custom",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/rumpo-custom",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-s23",
+      "name": "Lure Predator S23",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/s23",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-sabre-turbo",
+      "name": "Declasse Sabre Turbo",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/sabre-turbo",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-sadler",
+      "name": "Sadler",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/sadler",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-sanchez-livery",
+      "name": "Maibatsu Sanchez (livery)",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/sanchez-livery",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-schafter-lwb",
+      "name": "Benefactor Schafter LWB",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/schafter-lwb",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-scorcher",
+      "name": "PED Cycles Scorcher",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/scorcher",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-seashark",
+      "name": "Speedophile Seashark",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/seashark",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-seashark-2",
+      "name": "Speedophile Seashark",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/seashark-2",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-sheriff-suv",
+      "name": "Declasse Sheriff SUV",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/sheriff-suv",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-stanier",
+      "name": "Vapid Stanier",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/stanier",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-static-planes",
+      "name": "Static Planes",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/static-planes",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-stratum",
+      "name": "Zirconium Stratum",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/stratum",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-tailgater",
+      "name": "Obey Tailgater",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/tailgater",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-tow-truck",
+      "name": "Vapid Tow Truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/tow-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-trailer",
+      "name": "Trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-trailer-2",
+      "name": "Trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/trailer-2",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-trailer-3",
+      "name": "Trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/trailer-3",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-6x6-conversion-van",
+      "name": "Unnamed GTA VI 6x6 conversion van",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-6x6-conversion-van",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-audi-q7-inspired-suv",
+      "name": "Unnamed GTA VI Audi Q7-inspired SUV",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-audi-q7-inspired-suv",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-azimut-85-inspired-yacht",
+      "name": "Unnamed GTA VI Azimut 85-inspired yacht",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-azimut-85-inspired-yacht",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-azimut-atlantis-45-inspired-yacht",
+      "name": "Unnamed GTA VI Azimut Atlantis 45-inspired yacht",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-azimut-atlantis-45-inspired-yacht",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-boat-trailer",
+      "name": "Unnamed GTA VI boat trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-boat-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-box-trailer",
+      "name": "Unnamed GTA VI box trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-box-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-bravado-minivan",
+      "name": "Unnamed GTA VI Bravado minivan",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-minivan",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-bravado-minivan-taxi",
+      "name": "Unnamed GTA VI Bravado minivan taxi",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-minivan-taxi",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-bravado-monster-truck",
+      "name": "Unnamed GTA VI Bravado monster truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-bravado-monster-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-brute-excavator",
+      "name": "Unnamed GTA VI Brute excavator",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-brute-excavator",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-buick-reatta-inspired-convertible",
+      "name": "Unnamed GTA VI Buick Reatta-inspired convertible",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-buick-reatta-inspired-convertible",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-buick-skylark-inspired-car",
+      "name": "Unnamed GTA VI Buick Skylark-inspired car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-buick-skylark-inspired-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-burrito-shuttle-bus",
+      "name": "Unnamed GTA VI Burrito shuttle bus",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-burrito-shuttle-bus",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-canis-pickup-truck",
+      "name": "Unnamed GTA VI Canis pickup truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-canis-pickup-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-carbon-rs-stock-motorcycle",
+      "name": "Unnamed GTA VI Carbon RS stock motorcycle",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-carbon-rs-stock-motorcycle",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-chrysler-lebaron-town-and-country-inspired-station-wagon",
+      "name": "Unnamed GTA VI Chrysler LeBaron Town & Country-inspired station wagon",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-chrysler-lebaron-town-and-country-inspired-station-wagon",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-cigarette-38-top-gun-inspired-boat",
+      "name": "Unnamed GTA VI Cigarette 38' Top Gun-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-cigarette-38-top-gun-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-class-a-motorhome",
+      "name": "Unnamed GTA VI Class A motorhome",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-class-a-motorhome",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-contender-39st-inspired-boat",
+      "name": "Unnamed GTA VI Contender 39ST-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-contender-39st-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-contender-39st-inspired-police-boat",
+      "name": "Unnamed GTA VI Contender 39ST-inspired police boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-contender-39st-inspired-police-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-convertible",
+      "name": "Unnamed GTA VI convertible",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-convertible",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-crest-kayak",
+      "name": "Unnamed GTA VI Crest kayak",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-crest-kayak",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-crownline-275-ss-inspired-boat",
+      "name": "Unnamed GTA VI Crownline 275 SS-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-crownline-275-ss-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-dive-boat",
+      "name": "Unnamed GTA VI dive boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-dive-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-dodge-dakota-inspired-pickup-truck",
+      "name": "Unnamed GTA VI Dodge Dakota-inspired pickup truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-dodge-dakota-inspired-pickup-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-dodge-durango-inspired-suv",
+      "name": "Unnamed GTA VI Dodge Durango-inspired SUV",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-dodge-durango-inspired-suv",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-eurocopter-ec135-inspired-police-helicopter",
+      "name": "Unnamed GTA VI Eurocopter EC135-inspired police helicopter",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-eurocopter-ec135-inspired-police-helicopter",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-fishing-boat",
+      "name": "Unnamed GTA VI fishing boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-fishing-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-flatbed-trailer",
+      "name": "Unnamed GTA VI flatbed trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-flatbed-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-ford-f-series-inspired-flatbed-truck",
+      "name": "Unnamed GTA VI Ford F-Series-inspired flatbed truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-f-series-inspired-flatbed-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-ford-mustang-inspired-car",
+      "name": "Unnamed GTA VI Ford Mustang-inspired car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-mustang-inspired-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-ford-super-duty-inspired-monster-truck",
+      "name": "Unnamed GTA VI Ford Super Duty-inspired monster truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-ford-super-duty-inspired-monster-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-frauscher-1017-gt-inspired-boat",
+      "name": "Unnamed GTA VI Frauscher 1017 GT-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-frauscher-1017-gt-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-ge-genesis-inspired-locomotive",
+      "name": "Unnamed GTA VI GE Genesis-inspired locomotive",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-ge-genesis-inspired-locomotive",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-highfield-sport-900-inspired-boat",
+      "name": "Unnamed GTA VI Highfield Sport 900-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-highfield-sport-900-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-hitachi-rail-inspired-train",
+      "name": "Unnamed GTA VI Hitachi Rail-inspired train",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-hitachi-rail-inspired-train",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-horizon-pc60-inspired-yacht",
+      "name": "Unnamed GTA VI Horizon PC60-inspired yacht",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-horizon-pc60-inspired-yacht",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-impaler-lx-donked-out-car",
+      "name": "Unnamed GTA VI Impaler LX donked-out car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-impaler-lx-donked-out-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-isuzu-elf-inspired-truck",
+      "name": "Unnamed GTA VI Isuzu Elf-inspired truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-isuzu-elf-inspired-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-jet-ski-trailer",
+      "name": "Unnamed GTA VI jet ski trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-jet-ski-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-lure-predator-boat",
+      "name": "Unnamed GTA VI Lure Predator boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-lure-predator-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-l-rssen-73m-coral-ocean-inspired-yacht",
+      "name": "Unnamed GTA VI Lürssen 73m Coral Ocean-inspired yacht",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-l-rssen-73m-coral-ocean-inspired-yacht",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-mercedes-benz-sprinter-inspired-van",
+      "name": "Unnamed GTA VI Mercedes-Benz Sprinter-inspired van",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercedes-benz-sprinter-inspired-van",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-mercedes-benz-w211-inspired-saloon",
+      "name": "Unnamed GTA VI Mercedes-Benz W211-inspired saloon",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercedes-benz-w211-inspired-saloon",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-mercury-cougar-inspired-car",
+      "name": "Unnamed GTA VI Mercury Cougar-inspired car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-mercury-cougar-inspired-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-mobility-scooter",
+      "name": "Unnamed GTA VI mobility scooter",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-mobility-scooter",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-new-flyer-xcelsior-inspired-bus",
+      "name": "Unnamed GTA VI New Flyer Xcelsior-inspired bus",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-new-flyer-xcelsior-inspired-bus",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-offshore-supply-ship",
+      "name": "Unnamed GTA VI offshore supply ship",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-offshore-supply-ship",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-panther-inspired-airboat",
+      "name": "Unnamed GTA VI Panther-inspired airboat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-panther-inspired-airboat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-panther-inspired-poach-airboat",
+      "name": "Unnamed GTA VI Panther-inspired POACH airboat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-panther-inspired-poach-airboat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-ram-promaster-inspired-van",
+      "name": "Unnamed GTA VI Ram ProMaster-inspired van",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-ram-promaster-inspired-van",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-rb-s-ii-inspired-coast-guard-boat",
+      "name": "Unnamed GTA VI RB-S II-inspired coast guard boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-rb-s-ii-inspired-coast-guard-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-rb-s-inspired-boat",
+      "name": "Unnamed GTA VI RB-S-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-rb-s-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-rolls-royce-inspired-cabriolet",
+      "name": "Unnamed GTA VI Rolls-Royce-inspired cabriolet",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-rolls-royce-inspired-cabriolet",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sailing-yacht",
+      "name": "Unnamed GTA VI sailing yacht",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sailing-yacht",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sea-ray-350-sundancer-inspired-boat",
+      "name": "Unnamed GTA VI Sea Ray 350 Sundancer-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sea-ray-350-sundancer-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sea-doo-rxt-x-300-inspired-boat",
+      "name": "Unnamed GTA VI Sea-Doo RXT-X 300-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sea-doo-rxt-x-300-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-self-propelled-barge",
+      "name": "Unnamed GTA VI self-propelled barge",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-self-propelled-barge",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sentinel-classic-cabriolet",
+      "name": "Unnamed GTA VI Sentinel Classic cabriolet",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sentinel-classic-cabriolet",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sera-minivan",
+      "name": "Unnamed GTA VI SERA minivan",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sera-minivan",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-shrimp-boat",
+      "name": "Unnamed GTA VI shrimp boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-shrimp-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-skater-388-inspired-boat",
+      "name": "Unnamed GTA VI Skater 388-inspired boat",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-skater-388-inspired-boat",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sovereign-stock-motorcycle",
+      "name": "Unnamed GTA VI Sovereign stock motorcycle",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sovereign-stock-motorcycle",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sports-bike",
+      "name": "Unnamed GTA VI sports bike",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sports-bike",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-sports-car",
+      "name": "Unnamed GTA VI sports car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-sports-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-swamp-buggy",
+      "name": "Unnamed GTA VI swamp buggy",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-swamp-buggy",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-tethered-aerostat-radar-system-inspired-aircraft",
+      "name": "Unnamed GTA VI Tethered Aerostat Radar System-inspired aircraft",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-tethered-aerostat-radar-system-inspired-aircraft",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-tractor-unit",
+      "name": "Unnamed GTA VI tractor unit",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-tractor-unit",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-tulip-m-100-donked-out-car",
+      "name": "Unnamed GTA VI Tulip M-100 donked-out car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-tulip-m-100-donked-out-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-utility-trailer",
+      "name": "Unnamed GTA VI utility trailer",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-utility-trailer",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vapid-cargo-van",
+      "name": "Unnamed GTA VI Vapid cargo van",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-cargo-van",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vapid-donked-out-car",
+      "name": "Unnamed GTA VI Vapid donked-out car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-donked-out-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vapid-ghost-police-car",
+      "name": "Unnamed GTA VI Vapid ghost police car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-ghost-police-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vapid-police-car",
+      "name": "Unnamed GTA VI Vapid police car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-police-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vapid-taxi",
+      "name": "Unnamed GTA VI Vapid taxi",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vapid-taxi",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vcia-train",
+      "name": "Unnamed GTA VI VCIA train",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vcia-train",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-vcmm-train",
+      "name": "Unnamed GTA VI VCMM train",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-vcmm-train",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-verus-lifeguard-atv",
+      "name": "Unnamed GTA VI Verus lifeguard ATV",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-verus-lifeguard-atv",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-viewliner-inspired-railroad-car",
+      "name": "Unnamed GTA VI Viewliner-inspired railroad car",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-viewliner-inspired-railroad-car",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-weazel-news-helicopter",
+      "name": "Unnamed GTA VI Weazel News helicopter",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-weazel-news-helicopter",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-unnamed-gta-vi-willard-station-wagon",
+      "name": "Unnamed GTA VI Willard station wagon",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/unnamed-gta-vi-willard-station-wagon",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-utility-truck",
+      "name": "Vapid Utility Truck",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/utility-truck",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-vapid-montagne-pickup-lifeguard",
+      "name": "Vapid Montagne Pickup (Lifeguard)",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/vapid-montagne-pickup-lifeguard",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-walton-l35-stock",
+      "name": "Declasse Walton L35 Stock",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/walton-l35-stock",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-youga-classic",
+      "name": "Youga Classic",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/youga-classic",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-zion",
+      "name": "Übermacht Zion",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/zion",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-zombie-chopper",
+      "name": "Zombie Chopper",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/zombie-chopper",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
+    },
+    {
+      "entityId": "vehicles/databank-zorrusso",
+      "name": "Pegassi - Granforma Zorrusso",
+      "references": [
+        {
+          "sourcePage": "https://gta6databank.com/vehicles/zorrusso",
+          "imageUrl": null,
+          "license": "unknown",
+          "status": "no authorized image supplied",
+          "attribution": null
+        }
+      ],
+      "importedFiles": []
     }
   ],
   "databankSourceRecords": [
@@ -9418,7 +11714,7 @@
     "verifiedUrls": 3,
     "authorized": 0,
     "imported": 0,
-    "canonicalRecordsWithManifest": 360,
+    "canonicalRecordsWithManifest": 524,
     "pleb": "site prohibits bulk copying pictures",
     "databank": "API excludes images; no reuse license",
     "alternative": "Commons GTA VI category checked; no matching licensed in-game vehicle images verified"

@@ -24,3 +24,13 @@ Six official Rockstar media/add-on labels are separate from fifteen ordinary-mod
 ## Pleb Masters VI catalog expansion - 2026-12-11
 
 Source: https://vi.plebmasters.de/vehicles and https://vi.plebmasters.de/weapons. Single-source catalog facts (names, manufacturer in display label, class) are separate from earlier official and two-catalog entries. No images, guides, map data, source prose, technical identifiers or stats were copied. Source cards accessed via indexed public pages; direct request returned 403. Repeated indistinguishable labels are collapsed; full model/variant coverage is not established. The source explicitly excludes bulk copying pictures, guides and map data. Credit Pleb Masters: VI.
+
+## Local reconciliation (2026-12-12)
+
+Run python scripts/reconcile_catalog.py and python scripts/browser_test.py. Current mappings are in research/catalog-links-2026-12-12.json. Previous acquisition reports are historical. Review redistribution rights before publication.
+
+- GTA 6 Databank, with data from the GTA Wiki (gta.fandom.com) and Wikipedia contributors, and gtadb.org and all contributors. [Terms](https://gta6databank.com/api/v1). Databank-derived labels and mappings are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Normalized names and manufacturer fields. Omitted descriptions, media, statistics and cross-game class claims. 111 labels matched existing entries and 164 retain separate source identities. Model overlap remains possible.
+- [Pleb Masters VI](https://vi.plebmasters.de/vehicles) and [item list](https://vi.plebmasters.de/weapons) cover 327 and 75 cards. Repeated labels retain occurrence IDs. No guides, pictures or maps imported.
+- [GTABase vehicles](https://www.gtabase.com/gta-6/vehicles/) advertises 599 listings. 73 linked labels plus six candidates. Full acquisition pending permission due to explicit restriction on substantial vehicle database copying.
+- [GTABase items](https://www.gtabase.com/gta-6/weapons/) matched 229 indexed fictional labels and classes including named variants. Parent relationships remain unverified. No images, specifications, real-world counterparts or descriptions imported.
+- Car 4 remains unidentified. No new image reuse permission verified.
