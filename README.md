@@ -2,6 +2,8 @@
 
 Independent, evidence-first GTA VI metadata catalog. Version 0.2.0 is an early public MVP, not a complete asset database.
 
+**Community:** join the Vanta Discord at https://discord.gg/kn4qXazS9N
+
 ## Run locally
 Requires Python 3.10+ and a modern browser. No package installs.
 ```sh
