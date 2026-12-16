@@ -1,6 +1,6 @@
 # Vanta Database
 
-Independent, evidence-first GTA VI metadata catalog. Version 0.2.0 is a private review MVP, not a complete asset database.
+Independent, evidence-first GTA VI metadata catalog. Version 0.2.0 is an early public MVP, not a complete asset database.
 
 ## Run locally
 Requires Python 3.10+ and a modern browser. No package installs.
@@ -24,11 +24,21 @@ Run browser checks with `python scripts/browser_test.py` (Chrome and an already 
 - Native functions/namespaces: [Vanta Natives](https://github.com/VantaGTA6/natives). SixM integration is future work.
 - Build fails closed on unverified records and explicitly separates single-source community listings from corroborated and official evidence. CSV serializes nested evidence as JSON; JSON is canonical.
 
-## Deployment gate
-Keep this repository private. No Pages workflow or publishing configuration is supplied. After owner approval, review the dataset and rights, then publish the generated dist directory using an explicitly approved Pages setup. Hash routes and relative assets work under a project subpath. No login, backend, tracking, or external requests at runtime except user-clicked links. The noindex directive is not access control.
+## Hosting
+No Pages workflow is supplied yet. The generated `dist` directory is a static site: hash routes and relative assets work under a project subpath. No login, backend, tracking, or external requests at runtime except user-clicked links.
 
 ## Rights
-Independent project, not affiliated with Rockstar Games or Take-Two Interactive. Their trademarks and intellectual property remain theirs. No game files, artwork, private messages, or source prose are included. Third-party factual catalog labels are attributed. No blanket license is granted over third-party metadata. Original project code has no public license selected yet; owner approval is required before public release.
+Independent project, not affiliated with Rockstar Games or Take-Two Interactive. Their trademarks and intellectual property remain theirs. No game files, artwork, private messages, or source prose are included.
+
+- Project code (scripts, site, schema): [MIT](LICENSE).
+- Third-party catalog labels keep their sources' terms and are credited below; no blanket license is granted over them. Databank-derived labels and mappings are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Credits
+- [Rockstar Games](https://www.rockstargames.com/VI): official credits and media titles (factual labels only).
+- [Pleb Masters: VI](https://vi.plebmasters.de/): vehicle and weapon catalog labels and classes.
+- [GTABase](https://www.gtabase.com/gta-6/): vehicle and weapon labels and classes.
+- [GTA 6 Databank](https://gta6databank.com/), with data from the [GTA Wiki](https://gta.fandom.com/), Wikipedia contributors and [gtadb.org](https://gtadb.org/): vehicle labels and mappings (CC BY-SA 4.0).
+- Full source matrix and limits: [PROVENANCE.md](PROVENANCE.md).
 
 ## Peds audit
 

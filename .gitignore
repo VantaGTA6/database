@@ -2,3 +2,16 @@ dist/
 __pycache__/
 *.pyc
 .env*
+
+# AI assistant files and agent notes stay local (never published)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CODEX.md
+HANDOFF*.md
+.claude/
+.codex/
+.gemini/
+.cursor/
+.aider*
+management/
